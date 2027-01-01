@@ -1,0 +1,252 @@
+{
+  "command": "diff",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Клиент1",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Арифметика",
+      "to_method": "Сумма",
+      "file": "Рабочий/src/CommonModules/Клиент1/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Клиент1",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Арифметика",
+      "to_method": "Разность",
+      "file": "Рабочий/src/CommonModules/Клиент1/Module.bsl",
+      "line": 3
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Клиент2",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Текст",
+      "to_method": "СтрокаКода",
+      "file": "Рабочий/src/CommonModules/Клиент2/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Клиент2",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Текст",
+      "to_method": "ДлинаКода",
+      "file": "Рабочий/src/CommonModules/Клиент2/Module.bsl",
+      "line": 3
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Клиент3",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Коллекции",
+      "to_method": "Первый",
+      "file": "Рабочий/src/CommonModules/Клиент3/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Клиент3",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Коллекции",
+      "to_method": "Хвост",
+      "file": "Рабочий/src/CommonModules/Клиент3/Module.bsl",
+      "line": 3
+    }
+  ],
+  "mr_comment_contains": [
+    "| `Донор` | removed |",
+    "| `Арифметика` | added |",
+    "Module changes: added 3, removed 1, split 1.",
+    "<details><summary>For information: 2</summary>",
+    "part 1 → `Текст`; part 2 → `Коллекции`; part 3 → `Арифметика`"
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Арифметика": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 2,
+      "lcom4": 2,
+      "exports": 2,
+      "topic_source": "split",
+      "topic_count": 1
+    },
+    "Рабочий:CommonModule.Текст": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 2,
+      "lcom4": 2,
+      "exports": 2,
+      "topic_source": "split",
+      "topic_count": 1
+    },
+    "Рабочий:CommonModule.Коллекции": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 2,
+      "lcom4": 2,
+      "exports": 2,
+      "topic_source": "split",
+      "topic_count": 1
+    },
+    "Рабочий:CommonModule.Клиент1": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_sites": 2
+    },
+    "Рабочий:CommonModule.Клиент2": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_sites": 2
+    },
+    "Рабочий:CommonModule.Клиент3": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_sites": 2
+    }
+  },
+  "cycles": [],
+  "unused_exports": [],
+  "findings": [
+    {
+      "rule": "export-usage",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Донор"
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Донор"
+    }
+  ],
+  "unparsed": [],
+  "base_metrics": {
+    "Рабочий:CommonModule.Донор": {
+      "ce": 0,
+      "ca_files": 3,
+      "ca_sites": 6,
+      "lcom4": 6,
+      "exports": 6,
+      "caller_groups": [
+        {"methods": ["ДлинаКода", "СтрокаКода"], "callers": ["Рабочий:CommonModule.Клиент2"]},
+        {"methods": ["Первый", "Последний"], "callers": ["Рабочий:CommonModule.Клиент3"]},
+        {"methods": ["Разность", "Сумма"], "callers": ["Рабочий:CommonModule.Клиент1"]}
+      ],
+      "topic_source": "split",
+      "topic_count": 3,
+      "topics": [
+        {
+          "name": "Арифметика",
+          "source": "split",
+          "methods": [
+            "Разность",
+            "Сумма"
+          ]
+        },
+        {
+          "name": "Коллекции",
+          "source": "split",
+          "methods": [
+            "Первый",
+            "Последний"
+          ]
+        },
+        {
+          "name": "Текст",
+          "source": "split",
+          "methods": [
+            "ДлинаКода",
+            "СтрокаКода"
+          ]
+        }
+      ]
+    }
+  },
+  "diff": {
+    "methods_renamed": [],
+    "modules_added": [
+      "Рабочий:CommonModule.Арифметика",
+      "Рабочий:CommonModule.Коллекции",
+      "Рабочий:CommonModule.Текст"
+    ],
+    "modules_removed": [
+      "Рабочий:CommonModule.Донор"
+    ],
+    "modules_renamed": [],
+    "modules_split": [
+      {
+        "from": "Рабочий:CommonModule.Донор",
+        "into": [
+          "Рабочий:CommonModule.Арифметика",
+          "Рабочий:CommonModule.Коллекции",
+          "Рабочий:CommonModule.Текст"
+        ],
+        "methods": 6
+      }
+    ],
+    "methods_moved": [
+      {
+        "method": "ДлинаКода",
+        "from": "Рабочий:CommonModule.Донор",
+        "to": "Рабочий:CommonModule.Текст",
+        "to_method": "ДлинаКода",
+        "basis": "name_and_body"
+      },
+      {
+        "method": "Первый",
+        "from": "Рабочий:CommonModule.Донор",
+        "to": "Рабочий:CommonModule.Коллекции",
+        "to_method": "Первый",
+        "basis": "name_and_body"
+      },
+      {
+        "method": "Последний",
+        "from": "Рабочий:CommonModule.Донор",
+        "to": "Рабочий:CommonModule.Коллекции",
+        "to_method": "Хвост",
+        "basis": "similarity"
+      },
+      {
+        "method": "Разность",
+        "from": "Рабочий:CommonModule.Донор",
+        "to": "Рабочий:CommonModule.Арифметика",
+        "to_method": "Разность",
+        "basis": "name_and_body"
+      },
+      {
+        "method": "СтрокаКода",
+        "from": "Рабочий:CommonModule.Донор",
+        "to": "Рабочий:CommonModule.Текст",
+        "to_method": "СтрокаКода",
+        "basis": "name_and_body"
+      },
+      {
+        "method": "Сумма",
+        "from": "Рабочий:CommonModule.Донор",
+        "to": "Рабочий:CommonModule.Арифметика",
+        "to_method": "Сумма",
+        "basis": "name_and_body"
+      }
+    ],
+    "removed_calls": [],
+    "unresolved_added": []
+  }
+}

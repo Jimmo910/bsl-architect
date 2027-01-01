@@ -1,0 +1,3 @@
+[by_name]
+functions = [{ function = "Запустить", argument = 1 }]
+properties = ["Процедура"]

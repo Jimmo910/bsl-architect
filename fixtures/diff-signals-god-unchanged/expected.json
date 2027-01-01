@@ -1,0 +1,27 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "base_metrics": {
+    "Рабочий:CommonModule.Большой": {
+      "lines": 1200,
+      "exports": 20,
+      "lcom4": 5,
+      "ce": 4,
+      "god": true
+    }
+  },
+  "metrics": {
+    "Рабочий:CommonModule.Большой": {
+      "lines": 1200,
+      "exports": 20,
+      "lcom4": 5,
+      "ce": 4,
+      "god": true
+    }
+  },
+  "mr_comment_contains": [
+    "No new overloaded modules."
+  ]
+}

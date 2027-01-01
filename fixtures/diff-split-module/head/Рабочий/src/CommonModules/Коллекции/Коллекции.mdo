@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e6cb851c-1a68-4bdb-8e72-69a8f1f1cb66">
+  <name>Коллекции</name>
+  <server>true</server>
+  <clientManagedApplication>true</clientManagedApplication>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

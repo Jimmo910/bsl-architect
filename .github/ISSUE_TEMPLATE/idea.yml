@@ -1,0 +1,19 @@
+name: Idea
+description: A rule, a view or an option you miss
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or Russian, as you prefer. **Do not post your clients' or employer's code, names or data:** rewrite the sample with invented names.
+  - type: textarea
+    id: question
+    attributes:
+      label: Which question about the architecture should it answer?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: A small invented example, and what the tool should say about it.

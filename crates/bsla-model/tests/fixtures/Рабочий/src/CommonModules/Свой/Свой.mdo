@@ -1,0 +1,1 @@
+﻿<CommonModule uuid="own"><name>Свой</name><server>true</server><clientManagedApplication>true</clientManagedApplication><clientOrdinaryApplication>true</clientOrdinaryApplication><externalConnection>true</externalConnection><serverCall>true</serverCall><privileged>true</privileged><returnValuesReuse>DuringRequest</returnValuesReuse></CommonModule>

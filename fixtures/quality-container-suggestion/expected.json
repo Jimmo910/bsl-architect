@@ -1,0 +1,136 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "no-subsystem",
+      "level": "warn",
+      "message": "New object `П_ЗаплатыПакеты` is assigned only to the parent subsystem `Корень`, not to its children. Hint: create subsystem `Заплаты` for this placement (belongs to the suggested group)."
+    },
+    {
+      "rule": "no-subsystem",
+      "level": "warn",
+      "message": "New object `П_ЗаплатыОтбор` is assigned only to the parent subsystem `Корень`, not to its children. Hint: create subsystem `Заплаты` for this placement (belongs to the suggested group)."
+    },
+    {
+      "rule": "no-subsystem",
+      "level": "warn",
+      "message": "New object `П_ЗаплатыТекст` is assigned only to the parent subsystem `Корень`, not to its children. Hint: create subsystem `Заплаты` for this placement (belongs to the suggested group)."
+    },
+    {
+      "rule": "subsystem-suggestion",
+      "level": "info",
+      "message": "Suggested subsystem `Заплаты`: 3 objects (`П_ЗаплатыОтбор`, `П_ЗаплатыПакеты`, `П_ЗаплатыТекст`), shared callers 2, internal call sites 0."
+    }
+  ],
+  "components_report": {
+    "containers": [
+      {
+        "key": "Рабочий:Корень",
+        "direct_objects": [
+          "Рабочий:CommonModule.Второй",
+          "Рабочий:CommonModule.П_ЗаплатыОтбор",
+          "Рабочий:CommonModule.П_ЗаплатыПакеты",
+          "Рабочий:CommonModule.П_ЗаплатыТекст",
+          "Рабочий:CommonModule.Первый"
+        ],
+        "share": 1,
+        "dump": true
+      }
+    ],
+    "suggestions": [
+      {
+        "name": "Заплаты",
+        "objects": [
+          "Рабочий:CommonModule.П_ЗаплатыОтбор",
+          "Рабочий:CommonModule.П_ЗаплатыПакеты",
+          "Рабочий:CommonModule.П_ЗаплатыТекст"
+        ],
+        "basis": "name_stem",
+        "shared_callers": 2,
+        "internal_sites": 0,
+        "current": []
+      }
+    ],
+    "unplaced": [
+      {
+        "object": "Рабочий:CommonModule.Второй",
+        "placement": "container_only",
+        "hint": null
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаплатыОтбор",
+        "placement": "container_only",
+        "hint": {
+          "target": "Заплаты",
+          "kind": "suggested",
+          "sites": 0,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаплатыПакеты",
+        "placement": "container_only",
+        "hint": {
+          "target": "Заплаты",
+          "kind": "suggested",
+          "sites": 0,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаплатыТекст",
+        "placement": "container_only",
+        "hint": {
+          "target": "Заплаты",
+          "kind": "suggested",
+          "sites": 0,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.Первый",
+        "placement": "container_only",
+        "hint": null
+      }
+    ]
+  },
+  "diff": {
+    "modules_split": [
+      {
+        "from": "Рабочий:CommonModule.Донор",
+        "into": [
+          "Рабочий:CommonModule.П_ЗаплатыОтбор",
+          "Рабочий:CommonModule.П_ЗаплатыПакеты",
+          "Рабочий:CommonModule.П_ЗаплатыТекст"
+        ],
+        "methods": 3
+      }
+    ],
+    "methods_moved": [
+      {
+        "from": "Рабочий:CommonModule.Донор",
+        "to": "Рабочий:CommonModule.П_ЗаплатыПакеты",
+        "method": "ОбработатьПакеты",
+        "to_method": "ОбработатьПакеты"
+      },
+      {
+        "from": "Рабочий:CommonModule.Донор",
+        "to": "Рабочий:CommonModule.П_ЗаплатыОтбор",
+        "method": "ОбработатьОтбор",
+        "to_method": "ОбработатьОтбор"
+      },
+      {
+        "from": "Рабочий:CommonModule.Донор",
+        "to": "Рабочий:CommonModule.П_ЗаплатыТекст",
+        "method": "ОбработатьТекст",
+        "to_method": "ОбработатьТекст"
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "New objects (3): `П_ЗаплатыОтбор`, `П_ЗаплатыПакеты`, `П_ЗаплатыТекст` are assigned only to the parent subsystem `Корень`",
+    "Findings to check: 1"
+  ]
+}

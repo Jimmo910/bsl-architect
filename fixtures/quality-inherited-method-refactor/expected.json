@@ -1,0 +1,50 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "components_report": {
+    "components": [
+      {
+        "key": "Рабочий:Смешанная",
+        "objects": 4,
+        "modules": 4,
+        "lines": 8,
+        "ce": 0,
+        "ca": 0,
+        "instability": null,
+        "groups": [
+          [
+            "Рабочий:CommonModule.А",
+            "Рабочий:CommonModule.АКлиент"
+          ],
+          [
+            "Рабочий:CommonModule.Б",
+            "Рабочий:CommonModule.БКлиент"
+          ]
+        ],
+        "mixed": true,
+        "share": 0.4444,
+        "dump": false,
+        "group_users": [
+          [],
+          []
+        ]
+      }
+    ],
+    "suggestions": [
+      {
+        "name": "Заплаты",
+        "objects": [
+          "Рабочий:CommonModule.ЗаплатыОтбор",
+          "Рабочий:CommonModule.ЗаплатыПакеты",
+          "Рабочий:CommonModule.ЗаплатыТекст"
+        ],
+        "basis": "name_stem",
+        "shared_callers": 2,
+        "internal_sites": 0,
+        "current": []
+      }
+    ]
+  }
+}

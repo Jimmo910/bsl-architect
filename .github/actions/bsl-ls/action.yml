@@ -1,0 +1,41 @@
+name: Prepare BSL LS
+description: Verify and extract BSL LS and train an AppCDS archive for repeated JVM starts.
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-java@v5
+      with:
+        distribution: temurin
+        java-version: 21
+    - name: Download and prepare BSL LS
+      shell: bash
+      env:
+        BSL_LS_VERSION: 1.1.0-rc.10
+        BSL_LS_SHA256: ea6ebb5bcb46d92a6afd44db07d9ea5bb2c60f1f4c5ce77e1c79097004fd8ae7
+      run: |
+        set -euo pipefail
+        download="$RUNNER_TEMP/bsl-language-server.jar"
+        curl -fsSL -o "$download" "https://github.com/1c-syntax/bsl-language-server/releases/download/v${BSL_LS_VERSION}/bsl-language-server-${BSL_LS_VERSION}-exec.jar"
+        echo "${BSL_LS_SHA256}  $download" | sha256sum --check
+
+        # Extract once so each server can load its dependencies directly from lib/.
+        dir="$RUNNER_TEMP/bsl-ls"
+        java -Djarmode=tools -jar "$download" extract --destination "$dir"
+        shopt -s nullglob
+        jars=("$dir"/*.jar)
+        if (( ${#jars[@]} != 1 )) || [[ ! -f "${jars[0]}" ]]; then
+          echo "::error::Expected exactly one jar in $dir, found ${#jars[@]} matches"
+          exit 1
+        fi
+        jar="${jars[0]}"
+
+        # Short-lived JVMs benefit from limited compilation, serial GC and shared classes.
+        options=(-XX:TieredStopAtLevel=1 -XX:+UseSerialGC)
+        archive="$RUNNER_TEMP/bsl-ls.jsa"
+        java "${options[@]}" -XX:ArchiveClassesAtExit="$archive" -jar "$jar" version
+        test -s "$archive"
+        {
+          echo "BSL_LS_JAR=$jar"
+          echo "BSLA_TEST_JAVA=$(command -v java)"
+          echo "JAVA_TOOL_OPTIONS=${options[*]} -XX:SharedArchiveFile=$archive"
+        } >> "$GITHUB_ENV"

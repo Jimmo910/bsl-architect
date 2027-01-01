@@ -1,0 +1,1 @@
+<Configuration uuid="test-config"><name>Тесты</name><configurationExtensionPurpose>AddOn</configurationExtensionPurpose><commonModules>CommonModule.Проверки</commonModules></Configuration>

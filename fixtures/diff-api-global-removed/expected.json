@@ -1,0 +1,62 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "api-break",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Глобальный"
+    },
+    {
+      "rule": "removed-call",
+      "level": "block",
+      "module": "Рабочий:CommonModule.Глобальный"
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Глобальный"
+    }
+  ],
+  "diff": {
+    "removed_calls": [
+      {
+        "kind": "method",
+        "module": "Глобальный",
+        "method": "Пересчитать",
+        "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+        "line": 2,
+        "target": "Рабочий:CommonModule.Глобальный"
+      }
+    ],
+    "exports_changed": [
+      {
+        "module": "Рабочий:CommonModule.Глобальный",
+        "method": "Пересчитать",
+        "change": "removed",
+        "compatibility": "incompatible",
+        "public": true,
+        "callers_head": [
+          {
+            "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+            "line": 2
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Глобальный",
+        "method": "УдалённыйВызов",
+        "change": "removed",
+        "compatibility": "incompatible",
+        "public": true,
+        "callers_head": []
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "`Глобальный.Пересчитать`",
+    "`Клиент`, line 2",
+    "in `Глобальный`: removed 1 method: `УдалённыйВызов`; call sites in base: 1."
+  ]
+}

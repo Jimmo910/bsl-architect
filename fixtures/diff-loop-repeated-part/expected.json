@@ -1,0 +1,76 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "metrics": {
+    "Рабочий:DataProcessor.Экран/Form.Форма": {
+      "server_calls": [
+        {
+          "method": "Коллекция",
+          "line": 2,
+          "sites": 1,
+          "in_loop": 0
+        },
+        {
+          "method": "Граница",
+          "line": 7,
+          "sites": 1,
+          "in_loop": 0
+        },
+        {
+          "method": "Начало",
+          "line": 12,
+          "sites": 1,
+          "in_loop": 0
+        },
+        {
+          "method": "Тело",
+          "line": 17,
+          "sites": 1,
+          "in_loop": 1
+        },
+        {
+          "method": "Условие",
+          "line": 22,
+          "sites": 1,
+          "in_loop": 1
+        },
+        {
+          "method": "Вложенный",
+          "line": 27,
+          "sites": 1,
+          "in_loop": 1
+        },
+        {
+          "method": "После",
+          "line": 32,
+          "sites": 1,
+          "in_loop": 0
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "rule": "server-calls",
+      "level": "warn",
+      "module": "Рабочий:DataProcessor.Экран/Form.Форма",
+      "value": 1,
+      "threshold": 10
+    },
+    {
+      "rule": "server-calls",
+      "level": "warn",
+      "module": "Рабочий:DataProcessor.Экран/Form.Форма",
+      "value": 1,
+      "threshold": 10
+    },
+    {
+      "rule": "server-calls",
+      "level": "warn",
+      "module": "Рабочий:DataProcessor.Экран/Form.Форма",
+      "value": 1,
+      "threshold": 10
+    }
+  ]
+}

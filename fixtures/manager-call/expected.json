@@ -1,0 +1,70 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "manager",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:Document.Заказ/ManagerModule",
+      "to_method": "Проверить",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "manager",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:Catalog.Товары/ManagerModule",
+      "to_method": "Проверить",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 3
+    },
+    {
+      "kind": "call",
+      "form": "manager",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:DataProcessor.Загрузка/ManagerModule",
+      "to_method": "Проверить",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 4
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Вызовы": {
+      "ce": 3,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 2,
+      "ce_sites": 3
+    },
+    "Рабочий:Document.Заказ/ManagerModule": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    },
+    "Рабочий:Catalog.Товары/ManagerModule": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    },
+    "Рабочий:DataProcessor.Загрузка/ManagerModule": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    }
+  },
+  "cycles": [],
+  "unused_exports": [],
+  "findings": [],
+  "unparsed": []
+}

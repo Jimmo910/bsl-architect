@@ -1,0 +1,14 @@
+{
+  "command": "analyze",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "mr_comment_contains": [
+    "Internal exported methods: call sites 8, from tests 1, allowed by family or component 2, possible violations 5.",
+    "Internal modules of the base configuration: call sites 6, allowed by settings 1, from tests 1.",
+    "Overridable modules: 1, unrelated incoming calls: 2, outgoing call sites: 1, invalid methods: 2.",
+    "Exported methods outside interface regions: 6.",
+    "`НовыеЭкспорты` - 1.",
+    "- `СкрытыйКонтейнер` - 1.\n- and 1 more - see the full architecture map"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Вызовы": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.Сервис": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1
+    }
+  },
+  "cycles": [],
+  "unused_exports": [
+    {
+      "module": "Рабочий:CommonModule.Сервис",
+      "method": "Обработать",
+      "state": "no_calls"
+    }
+  ],
+  "findings": [
+    {
+      "rule": "unused-export",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Сервис"
+    }
+  ],
+  "unparsed": []
+}

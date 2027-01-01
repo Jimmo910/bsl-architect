@@ -1,0 +1,184 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "methods": {
+    "Рабочий:CommonModule.Факты": {
+      "Параметры": {
+        "regions": [
+          "ПрограммныйИнтерфейс",
+          "Данные"
+        ],
+        "visibility": "public",
+        "parameters": [
+          {
+            "name": "Число",
+            "by_value": true,
+            "default": "-\n1"
+          },
+          {
+            "name": "Плюс",
+            "by_value": false,
+            "default": "+\n2"
+          },
+          {
+            "name": "Строка",
+            "by_value": false,
+            "default": "\"Т\""
+          },
+          {
+            "name": "Дата",
+            "by_value": false,
+            "default": "'20261205'"
+          },
+          {
+            "name": "Да",
+            "by_value": false,
+            "default": "истина"
+          },
+          {
+            "name": "Нет",
+            "by_value": false,
+            "default": "ложь"
+          },
+          {
+            "name": "Пусто",
+            "by_value": false,
+            "default": "неопределено"
+          },
+          {
+            "name": "Нуль",
+            "by_value": false,
+            "default": "null"
+          },
+          {
+            "name": "Обязательный",
+            "by_value": false,
+            "default": null
+          }
+        ],
+        "context": "server_no_context",
+        "calls_proceed": false,
+        "complexity": 1,
+        "loops": []
+      },
+      "Служебный": {
+        "regions": [
+          "СлужебныйПрограммныйИнтерфейс"
+        ],
+        "visibility": "internal",
+        "parameters": [],
+        "context": "unspecified",
+        "calls_proceed": false,
+        "complexity": 1,
+        "loops": []
+      },
+      "Обертка": {
+        "regions": [
+          "СлужебныеПроцедурыИФункции"
+        ],
+        "visibility": "private",
+        "parameters": [],
+        "context": "unspecified",
+        "calls_proceed": true,
+        "complexity": 1,
+        "loops": []
+      },
+      "Подмена": {
+        "regions": [
+          "СлужебныеПроцедурыИФункции"
+        ],
+        "visibility": "private",
+        "parameters": [],
+        "context": "unspecified",
+        "calls_proceed": false,
+        "complexity": 1,
+        "loops": []
+      },
+      "Сложный": {
+        "regions": [],
+        "visibility": "none",
+        "parameters": [],
+        "context": "unspecified",
+        "calls_proceed": false,
+        "complexity": 12,
+        "loops": [
+          {
+            "start_line": 31,
+            "start_col": 20,
+            "end_line": 41,
+            "end_col": 14
+          },
+          {
+            "start_line": 32,
+            "start_col": 8,
+            "end_line": 40,
+            "end_col": 18
+          }
+        ]
+      },
+      "ПослеЦикла": {
+        "regions": [],
+        "visibility": "none",
+        "parameters": [],
+        "context": "unspecified",
+        "calls_proceed": false,
+        "complexity": 1,
+        "loops": []
+      }
+    },
+    "Рабочий:CommonModule.English": {
+      "Run": {
+        "regions": [
+          "Public",
+          "Operations"
+        ],
+        "visibility": "public",
+        "parameters": [
+          {
+            "name": "Value",
+            "by_value": true,
+            "default": "ложь"
+          },
+          {
+            "name": "Required",
+            "by_value": false,
+            "default": null
+          }
+        ],
+        "context": "client",
+        "calls_proceed": true,
+        "complexity": 2,
+        "loops": [
+          {
+            "start_line": 5,
+            "start_col": 23,
+            "end_line": 5,
+            "end_col": 63
+          }
+        ]
+      },
+      "Outside": {
+        "regions": [],
+        "visibility": "none",
+        "parameters": [],
+        "context": "unspecified",
+        "calls_proceed": false,
+        "complexity": 1,
+        "loops": []
+      }
+    }
+  },
+  "data_objects": {
+    "Рабочий:CommonModule.Факты": [
+      "Catalog.Товары",
+      "Document.Заказ"
+    ],
+    "Рабочий:CommonModule.English": [
+      "Catalog.Items"
+    ]
+  },
+  "unparsed": [],
+  "unresolved": [],
+  "findings": []
+}

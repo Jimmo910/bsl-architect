@@ -1,0 +1,23 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "components_report": {
+    "mutual": [
+      [
+        "Рабочий:А",
+        "Рабочий:Б"
+      ]
+    ],
+    "cycles": [
+      [
+        "Рабочий:А",
+        "Рабочий:Б"
+      ]
+    ]
+  },
+  "mr_comment_contains": [
+    "No new mutual subsystem dependencies."
+  ]
+}

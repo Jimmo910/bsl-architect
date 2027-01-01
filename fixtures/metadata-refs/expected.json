@@ -1,0 +1,55 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [
+    {
+      "kind": "metadata",
+      "form": "event_subscription",
+      "from": null,
+      "from_method": null,
+      "from_object": "EventSubscription.Подписка",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Событие",
+      "file": "Рабочий/src/EventSubscriptions/Подписка/Подписка.mdo",
+      "line": 6
+    },
+    {
+      "kind": "metadata",
+      "form": "scheduled_job",
+      "from": null,
+      "from_method": null,
+      "from_object": "ScheduledJob.Задание",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Задание",
+      "file": "Рабочий/src/ScheduledJobs/Задание/Задание.mdo",
+      "line": 4
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Сервис": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 3
+    }
+  },
+  "cycles": [],
+  "unused_exports": [
+    {
+      "module": "Рабочий:CommonModule.Сервис",
+      "method": "Ложный",
+      "state": "no_calls"
+    }
+  ],
+  "findings": [
+    {
+      "rule": "unused-export",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Сервис"
+    }
+  ],
+  "unparsed": []
+}

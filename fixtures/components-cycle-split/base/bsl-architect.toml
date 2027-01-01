@@ -1,0 +1,11 @@
+[rules]
+removed-call = "off"
+new-cycle = "warn"
+ce = "off"
+module-size = "off"
+unused-export = "off"
+topics = "off"
+export-changed = "off"
+dynamic-call = "off"
+unparsed-file = "off"
+source-discrepancy = "off"

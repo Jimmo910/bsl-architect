@@ -1,0 +1,59 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "global_unqualified",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Глобальный",
+      "to_method": "Общая",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "internal",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Вызовы",
+      "to_method": "Перекрытая",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 3
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Вызовы": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.Глобальный": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 2
+    }
+  },
+  "cycles": [],
+  "unused_exports": [
+    {
+      "module": "Рабочий:CommonModule.Глобальный",
+      "method": "Перекрытая",
+      "state": "no_calls"
+    }
+  ],
+  "findings": [
+    {
+      "rule": "unused-export",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Глобальный"
+    }
+  ],
+  "unparsed": []
+}

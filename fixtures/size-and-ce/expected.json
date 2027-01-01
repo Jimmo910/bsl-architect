@@ -1,0 +1,159 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 74,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Зависимый",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.ЦельА",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Зависимый/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Зависимый",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.ЦельБ",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Зависимый/Module.bsl",
+      "line": 3
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Зависимый",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.ЦельВ",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Зависимый/Module.bsl",
+      "line": 4
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Зависимый",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.ЦельА",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Зависимый/Module.bsl",
+      "line": 5
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.НаПорогеCe",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.ЦельА",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/НаПорогеCe/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.НаПорогеCe",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.ЦельБ",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/НаПорогеCe/Module.bsl",
+      "line": 3
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Длинный": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "lines": 31
+    },
+    "Рабочий:CommonModule.РовноПорог": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "lines": 30
+    },
+    "Рабочий:CommonModule.Зависимый": {
+      "ce": 3,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_sites": 4
+    },
+    "Рабочий:CommonModule.НаПорогеCe": {
+      "ce": 2,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_sites": 2
+    },
+    "Рабочий:CommonModule.ЦельА": {
+      "ce": 0,
+      "ca_files": 2,
+      "ca_sites": 3,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.ЦельБ": {
+      "ce": 0,
+      "ca_files": 2,
+      "ca_sites": 2,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.ЦельВ": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    }
+  },
+  "cycles": [],
+  "unused_exports": [],
+  "findings": [
+    {
+      "rule": "ce",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Зависимый"
+    },
+    {
+      "rule": "module-size",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Длинный"
+    }
+  ],
+  "unparsed": [],
+  "deviations": [
+    {
+      "key": "thresholds.ce",
+      "default": "6",
+      "value": "2"
+    },
+    {
+      "key": "thresholds.module_lines",
+      "default": "1000",
+      "value": "30"
+    }
+  ],
+  "mr_comment_contains": [
+    "Non-default settings"
+  ],
+  "mr_comment_deviation_rows": [
+    [
+      "thresholds.ce",
+      "6",
+      "2"
+    ],
+    [
+      "thresholds.module_lines",
+      "1000",
+      "30"
+    ]
+  ]
+}

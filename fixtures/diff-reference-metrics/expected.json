@@ -1,0 +1,101 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "metrics": {
+    "Рабочий:CommonModule.Обработчики": {
+      "depth": 2,
+      "depth_next": "Рабочий:CommonModule.ПередачаВызовСервера",
+      "server_calls": [
+        {
+          "method": "Обработать",
+          "line": 3,
+          "sites": 0,
+          "in_loop": 0
+        },
+        {
+          "method": "Обработать",
+          "line": 7,
+          "sites": 11,
+          "in_loop": 0
+        }
+      ],
+      "envy": [
+        {
+          "method": "Обработать",
+          "line": 7,
+          "target": "Рабочий:CommonModule.ПередачаВызовСервера",
+          "sites": 11,
+          "internal_sites": 0
+        }
+      ]
+    },
+    "Рабочий:CommonModule.ПередачаВызовСервера": {
+      "depth": 1,
+      "depth_next": "Рабочий:CommonModule.Данные",
+      "pass_through": 1
+    },
+    "Рабочий:CommonModule.Данные": {
+      "depth": 0,
+      "depth_next": null
+    },
+    "Рабочий:CommonModule.EnglishCaller": {
+      "depth": 0,
+      "server_calls": [
+        {
+          "method": "ClientStep",
+          "line": 11,
+          "sites": 0,
+          "in_loop": 0
+        },
+        {
+          "method": "Run",
+          "line": 2,
+          "sites": 1,
+          "in_loop": 0
+        },
+        {
+          "method": "ЦиклСОбращением",
+          "line": 14,
+          "sites": 2,
+          "in_loop": 1
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "rule": "server-calls",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Обработчики",
+      "value": 11,
+      "threshold": 3
+    },
+    {
+      "rule": "complexity-growth",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Обработчики",
+      "base_value": 21,
+      "value": 22,
+      "threshold": 20
+    }
+  ],
+  "diff": {
+    "methods_added": [],
+    "methods_changed": [
+      {
+        "module": "Рабочий:CommonModule.Обработчики",
+        "method": "Обработать",
+        "base_module": "Рабочий:CommonModule.Обработчики",
+        "base_method": "Обработать",
+        "line": 7,
+        "base_line": 7
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "Each call requires a server round trip (standard 487).",
+    "increased from 21 to 22.",
+    "and 1 more - see the full architecture map"
+  ]
+}

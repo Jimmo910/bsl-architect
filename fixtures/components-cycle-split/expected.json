@@ -1,0 +1,21 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "components_report": {
+    "cycles": [
+      [
+        "Рабочий:А",
+        "Рабочий:Б"
+      ],
+      [
+        "Рабочий:В",
+        "Рабочий:Г"
+      ]
+    ]
+  },
+  "diff": {
+    "cycles_added": []
+  }
+}

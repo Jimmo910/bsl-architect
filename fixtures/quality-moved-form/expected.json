@@ -1,0 +1,24 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "no-subsystem",
+      "level": "warn",
+      "message": "New object `Document.Отгрузка` is outside all subsystems. No clear candidate. Choose a subsystem based on the purpose of the object."
+    }
+  ],
+  "diff": {
+    "modules_renamed": [
+      {
+        "from": "Рабочий:Document.Заказ/Form.Основная",
+        "to": "Рабочий:Document.Отгрузка/Form.Основная",
+        "uuid": "3b81b6bc-057f-9aa2-608f-56f0af7b9258"
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "New object `Document.Отгрузка` is outside all subsystems."
+  ]
+}

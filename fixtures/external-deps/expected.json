@@ -1,0 +1,80 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Заимствованный",
+      "to_method": "НовыйМетод",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 6
+    }
+  ],
+  "external_edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "module": "ОбщегоНазначения",
+      "method": "СообщитьПользователю",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "module": "ОбщегоНазначения",
+      "method": "СообщитьПользователю",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 3
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "module": "БазовыйСервис",
+      "method": "Проверить",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 4
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "module": "Заимствованный",
+      "method": "БазовыйМетод",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 5
+    }
+  ],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Вызовы": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_sites": 1,
+      "ce_external": 3
+    },
+    "Рабочий:CommonModule.Заимствованный": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    }
+  },
+  "cycles": [],
+  "unused_exports": [],
+  "findings": [],
+  "unparsed": []
+}

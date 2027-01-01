@@ -1,0 +1,38 @@
+name: Bug or code that is read wrongly
+description: A crash, a wrong number, a missing or extra call
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or Russian, as you prefer. **Do not post your clients' or employer's code, names or data:** rewrite the sample with invented names.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Small BSL sample that shows the problem
+      description: Invented names only. Say which module each part belongs to.
+      render: text
+  - type: textarea
+    id: run
+    attributes:
+      label: Command, settings and output
+      description: The command line, the related part of bsl-architect.toml, the error text. Check them for private names and paths.
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: bsl-architect version or commit, BSL Language Server, Java, operating system
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Private data
+      options:
+        - label: This report contains no code, names or data of my clients or employer.
+          required: true

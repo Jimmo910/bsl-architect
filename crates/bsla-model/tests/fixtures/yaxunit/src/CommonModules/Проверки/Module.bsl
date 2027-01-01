@@ -1,0 +1,2 @@
+Procedure Test() Export
+EndProcedure

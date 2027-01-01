@@ -1,0 +1,30 @@
+{
+  "command": "diff",
+  "run_mode": "warn",
+  "exit_code": 74,
+  "unparsed": [
+    {
+      "file": "Рабочий/src/CommonModules/Сломанный/Module.bsl",
+      "line": 5
+    },
+    {
+      "file": "Рабочий/src/CommonModules/Сломанный/Module.bsl",
+      "line": 6
+    },
+    {
+      "file": "Рабочий/src/CommonModules/НовыйСломанный/Module.bsl",
+      "line": 5
+    },
+    {
+      "file": "Рабочий/src/CommonModules/НовыйСломанный/Module.bsl",
+      "line": 6
+    }
+  ],
+  "findings": [
+    {
+      "rule": "unparsed-file",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.НовыйСломанный"
+    }
+  ]
+}

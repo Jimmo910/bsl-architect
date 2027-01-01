@@ -1,0 +1,126 @@
+{
+  "command": "analyze",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "components_report": {
+    "suggestions": [
+      {
+        "name": "ЗаказКолодца",
+        "objects": [
+          "Рабочий:CommonModule.П_ЗаказКолодца",
+          "Рабочий:CommonModule.П_ЗаказКолодцаВызовСервера",
+          "Рабочий:CommonModule.П_ЗаказКолодцаКлиент"
+        ],
+        "basis": "name_stem",
+        "shared_callers": 0,
+        "internal_sites": 2,
+        "current": []
+      },
+      {
+        "name": "ЗаказПчеловодам",
+        "objects": [
+          "Рабочий:CommonModule.П_ЗаказПчеловодам",
+          "Рабочий:CommonModule.П_ЗаказПчеловодамВызовСервера",
+          "Рабочий:CommonModule.П_ЗаказПчеловодамКлиент"
+        ],
+        "basis": "name_stem",
+        "shared_callers": 0,
+        "internal_sites": 2,
+        "current": []
+      }
+    ],
+    "unplaced": [
+      {
+        "object": "Рабочий:CommonModule.П_Второй",
+        "placement": "none",
+        "hint": null
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаказКолодца",
+        "placement": "none",
+        "hint": {
+          "target": "ЗаказКолодца",
+          "kind": "suggested",
+          "sites": 1,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаказКолодцаВызовСервера",
+        "placement": "none",
+        "hint": {
+          "target": "ЗаказКолодца",
+          "kind": "suggested",
+          "sites": 2,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаказКолодцаКлиент",
+        "placement": "none",
+        "hint": {
+          "target": "ЗаказКолодца",
+          "kind": "suggested",
+          "sites": 1,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаказНаПробуждение",
+        "placement": "none",
+        "hint": null
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаказНаПробуждениеКлиент",
+        "placement": "none",
+        "hint": null
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаказНаСказку",
+        "placement": "none",
+        "hint": null
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаказПчеловодам",
+        "placement": "none",
+        "hint": {
+          "target": "ЗаказПчеловодам",
+          "kind": "suggested",
+          "sites": 1,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаказПчеловодамВызовСервера",
+        "placement": "none",
+        "hint": {
+          "target": "ЗаказПчеловодам",
+          "kind": "suggested",
+          "sites": 2,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаказПчеловодамКлиент",
+        "placement": "none",
+        "hint": {
+          "target": "ЗаказПчеловодам",
+          "kind": "suggested",
+          "sites": 1,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаказСервер",
+        "placement": "none",
+        "hint": null
+      },
+      {
+        "object": "Рабочий:CommonModule.П_Первый",
+        "placement": "none",
+        "hint": null
+      }
+    ]
+  }
+}

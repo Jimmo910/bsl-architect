@@ -1,0 +1,44 @@
+{
+  "command": "analyze",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "metrics": {
+    "Рабочий:CommonModule.Темы": {
+      "topic_source": "regions",
+      "topic_count": 2,
+      "region_topics": 2
+    },
+    "Рабочий:CommonModule.English": {
+      "topic_source": "regions",
+      "topic_count": 1,
+      "region_topics": 1
+    },
+    "Рабочий:CommonModule.БезРазметки": {
+      "topic_source": "lcom4",
+      "topic_count": 1,
+      "region_topics": 0
+    },
+    "Рабочий:CommonModule.Приоритет": {
+      "topic_source": "settings",
+      "topic_count": 2,
+      "topics": [
+        {
+          "name": "Настроенная",
+          "source": "settings",
+          "methods": [
+            "Первый"
+          ]
+        },
+        {
+          "name": "Печать",
+          "source": "regions",
+          "methods": [
+            "Второй"
+          ]
+        }
+      ],
+      "region_topics": 2
+    }
+  }
+}

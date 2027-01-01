@@ -1,0 +1,69 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 74,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Сломанный",
+      "from_method": "ДоОшибки",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Сломанный/Module.bsl",
+      "line": 2
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Вызовы": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.Сервис": {
+      "ce": 0,
+      "ca_files": 2,
+      "ca_sites": 2,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.Сломанный": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 2,
+      "methods": 2
+    }
+  },
+  "cycles": [],
+  "unused_exports": [],
+  "findings": [
+    {
+      "rule": "unparsed-file",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Сломанный"
+    }
+  ],
+  "unparsed": [
+    {
+      "file": "Рабочий/src/CommonModules/Сломанный/Module.bsl",
+      "line": 5
+    },
+    {
+      "file": "Рабочий/src/CommonModules/Сломанный/Module.bsl",
+      "line": 6
+    }
+  ]
+}

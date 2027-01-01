@@ -1,0 +1,5 @@
+<ScheduledJob uuid="job">
+<name>Обновление</name>
+<!-- комментарий -->
+<methodName>CommonModule.Свой.Фон</methodName>
+</ScheduledJob>

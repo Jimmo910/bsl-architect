@@ -1,0 +1,31 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "api-break",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.СтарыйСервис",
+      "message": "Breaking public interface change: module renamed from `СтарыйСервис` to `НовыйСервис`. Public methods: 1. Old qualified names are no longer available. Customer extensions in other repositories may call them."
+    }
+  ],
+  "diff": {
+    "exports_changed": [
+      {
+        "module": "Рабочий:CommonModule.СтарыйСервис",
+        "method": "Рассчитать",
+        "change": "moved",
+        "compatibility": "incompatible",
+        "public": true,
+        "callers_head": []
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "module renamed",
+    "`СтарыйСервис`",
+    "`НовыйСервис`",
+    "Public methods: 1"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Caller",
+      "from_method": "Run",
+      "to": "Рабочий:CommonModule.Service",
+      "to_method": "Perform",
+      "file": "Рабочий/src/CommonModules/Caller/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "manager",
+      "from": "Рабочий:CommonModule.Caller",
+      "from_method": "Run",
+      "to": "Рабочий:Document.Order/ManagerModule",
+      "to_method": "Check",
+      "file": "Рабочий/src/CommonModules/Caller/Module.bsl",
+      "line": 3
+    },
+    {
+      "kind": "call",
+      "form": "internal",
+      "from": "Рабочий:CommonModule.Caller",
+      "from_method": "Run",
+      "to": "Рабочий:CommonModule.Caller",
+      "to_method": "Local",
+      "file": "Рабочий/src/CommonModules/Caller/Module.bsl",
+      "line": 4
+    },
+    {
+      "kind": "call",
+      "form": "global_unqualified",
+      "from": "Рабочий:CommonModule.Caller",
+      "from_method": "Run",
+      "to": "Рабочий:CommonModule.Global",
+      "to_method": "Shared",
+      "file": "Рабочий/src/CommonModules/Caller/Module.bsl",
+      "line": 5
+    },
+    {
+      "kind": "call",
+      "form": "manager",
+      "from": "Рабочий:CommonModule.Caller",
+      "from_method": "Run",
+      "to": "Рабочий:Catalog.Item/ManagerModule",
+      "to_method": "Check",
+      "file": "Рабочий/src/CommonModules/Caller/Module.bsl",
+      "line": 11
+    },
+    {
+      "kind": "call",
+      "form": "manager",
+      "from": "Рабочий:CommonModule.Caller",
+      "from_method": "Run",
+      "to": "Рабочий:DataProcessor.Tool/ManagerModule",
+      "to_method": "Check",
+      "file": "Рабочий/src/CommonModules/Caller/Module.bsl",
+      "line": 12
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [
+    {
+      "kind": "eval",
+      "module": "Рабочий:CommonModule.Caller",
+      "method": "Run",
+      "file": "Рабочий/src/CommonModules/Caller/Module.bsl",
+      "line": 9,
+      "accessor": null,
+      "literal_module": null
+    },
+    {
+      "kind": "execute",
+      "module": "Рабочий:CommonModule.Caller",
+      "method": "Run",
+      "file": "Рабочий/src/CommonModules/Caller/Module.bsl",
+      "line": 10,
+      "accessor": null,
+      "literal_module": null
+    }
+  ],
+  "metrics": {
+    "Рабочий:CommonModule.Caller": {
+      "ce": 5,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 2,
+      "ce_sites": 5
+    },
+    "Рабочий:CommonModule.Service": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    },
+    "Рабочий:Document.Order/ManagerModule": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.Global": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    },
+    "Рабочий:Catalog.Item/ManagerModule": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    },
+    "Рабочий:DataProcessor.Tool/ManagerModule": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    }
+  },
+  "cycles": [],
+  "unused_exports": [],
+  "findings": [],
+  "unparsed": []
+}

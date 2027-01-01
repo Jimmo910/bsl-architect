@@ -1,0 +1,55 @@
+{
+  "command": "analyze",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "components_report": {
+    "edges": [
+      {
+        "from": "Рабочий:А",
+        "to": "Рабочий:Б",
+        "sites": 1,
+        "module_pairs": [
+          [
+            "Рабочий:CommonModule.Первый",
+            "Рабочий:CommonModule.Второй"
+          ]
+        ],
+        "interface_methods": 2,
+        "used_methods": 2,
+        "interface_modules": 2,
+        "used_modules": 2
+      },
+      {
+        "from": "Рабочий:А",
+        "to": "Рабочий:В",
+        "sites": 1,
+        "module_pairs": [
+          [
+            "Рабочий:CommonModule.Общий",
+            "Рабочий:CommonModule.Третий"
+          ]
+        ],
+        "interface_methods": 1,
+        "used_methods": 1,
+        "interface_modules": 1,
+        "used_modules": 1
+      },
+      {
+        "from": "Рабочий:Б",
+        "to": "Рабочий:В",
+        "sites": 1,
+        "module_pairs": [
+          [
+            "Рабочий:CommonModule.Общий",
+            "Рабочий:CommonModule.Третий"
+          ]
+        ],
+        "interface_methods": 1,
+        "used_methods": 1,
+        "interface_modules": 1,
+        "used_modules": 1
+      }
+    ]
+  }
+}

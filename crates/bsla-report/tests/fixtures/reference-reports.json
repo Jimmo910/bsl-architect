@@ -1,0 +1,2731 @@
+{
+  "clean": {
+    "schema_version": "1.1.0",
+    "tool": {
+      "analyzer_version": "0.2.0",
+      "bsl_ls_version": "1.1.0-rc.10",
+      "java_version": "21"
+    },
+    "mode": "diff",
+    "run_mode": "block",
+    "settings": {
+      "file": "bsl-architect.toml",
+      "effective": {
+        "projects": {
+          "test_masks": [
+            "yaxunit",
+            "*tests*",
+            "*тест*"
+          ],
+          "exclude": []
+        },
+        "thresholds": {
+          "ce": 6,
+          "module_lines": 1000,
+          "topics": 1,
+          "cohesion_yellow": 2,
+          "cohesion_red": 4,
+          "server_calls": 3,
+          "complexity": 20
+        },
+        "thresholds_test": {
+          "ce": 9,
+          "module_lines": 0,
+          "topics": null
+        },
+        "rules": {
+          "ce": "warn",
+          "dynamic-call": "info",
+          "export-changed": "info",
+          "module-size": "warn",
+          "new-cycle": "warn",
+          "removed-call": "block",
+          "source-discrepancy": "warn",
+          "topics": "warn",
+          "unparsed-file": "warn",
+          "unused-export": "warn",
+          "subsystem-cohesion": "warn",
+          "subsystem-suggestion": "info",
+          "no-subsystem": "warn"
+        },
+        "public_api": [],
+        "topics": [],
+        "dynamic": {
+          "module_accessors": [
+            "ОбщегоНазначения.ОбщийМодуль",
+            "ОбщегоНазначенияКлиент.ОбщийМодуль",
+            "ОбщегоНазначенияКлиентСервер.ОбщийМодуль",
+            "CommonUse.CommonModule",
+            "Common.CommonModule",
+            "CommonClient.CommonModule"
+          ]
+        },
+        "by_name": {
+          "functions": [
+            {
+              "function": "ОбщегоНазначения.ВыполнитьМетодКонфигурации",
+              "argument": 0
+            },
+            {
+              "function": "ДлительныеОперации.ВыполнитьВФоне",
+              "argument": 0
+            },
+            {
+              "function": "ДлительныеОперации.ВыполнитьФункцию",
+              "argument": 1
+            },
+            {
+              "function": "ДлительныеОперации.ВыполнитьПроцедуру",
+              "argument": 1
+            },
+            {
+              "function": "ФоновыеЗадания.Выполнить",
+              "argument": 0
+            }
+          ],
+          "properties": [
+            "Процедура",
+            "Procedure",
+            "ИмяМетода"
+          ],
+          "any_literal": false
+        },
+        "external": {
+          "modules": []
+        },
+        "lsp": {
+          "pipeline": 32,
+          "jvm_args": [],
+          "startup_timeout_s": 600,
+          "request_timeout_s": 120,
+          "max_passes": 5
+        },
+        "architecture": {
+          "groups": [],
+          "layers": [],
+          "forbidden": [],
+          "independent": [],
+          "only_through": []
+        },
+        "history": {
+          "enabled": true,
+          "months": 12,
+          "max_files_per_commit": 50,
+          "max_objects_per_commit": 20,
+          "task_digits_min": 4,
+          "task_digits_max": 6
+        },
+        "components": {
+          "shared_data_max_users": 5,
+          "min_objects": 4,
+          "min_group": 2,
+          "cohesive_share": 0.6,
+          "dump_share": 0.4,
+          "interface_only": [],
+          "suggest_min_objects": 5,
+          "suggest_min_shared_callers": 2,
+          "suggest_min_sites": 5,
+          "suggest_min_share": 0.3,
+          "suggest_covered_share": 0.8,
+          "ignore_suggestions": [],
+          "hint_min_sites": 3,
+          "exempt": [],
+          "container_is_placement": false,
+          "generic_stems": [
+            "Настройки",
+            "Настройка",
+            "Обработка",
+            "Обновление",
+            "Выгрузка",
+            "Загрузка",
+            "Обмен",
+            "Работа",
+            "Получение",
+            "Создание",
+            "Заполнение",
+            "Проверка",
+            "Общий",
+            "Общие",
+            "Общего",
+            "Сервис",
+            "Утилиты",
+            "Интеграция"
+          ]
+        }
+      },
+      "deviations": []
+    },
+    "head": {
+      "revision": {
+        "sha": "fedcba9876543210",
+        "dirty": false,
+        "label": "head"
+      },
+      "projects": [
+        {
+          "name": "Расширение",
+          "role": "production",
+          "configuration_name": "Расширение",
+          "uuid": "uuid-project",
+          "is_extension": true,
+          "name_prefix": "Расш_"
+        }
+      ],
+      "modules": [
+        {
+          "key": "Расширение:CommonModule.Заплаты",
+          "project": "Расширение",
+          "role": "production",
+          "kind": "common_module",
+          "owner": "CommonModule.Заплаты",
+          "part": null,
+          "name": "Заплаты",
+          "path": "Расширение/src/CommonModules/Заплаты/Module.bsl",
+          "uuid": "uuid-Заплаты",
+          "belonging": "own",
+          "common": {
+            "server": true,
+            "client_managed": false,
+            "client_ordinary": false,
+            "external_connection": false,
+            "server_call": true,
+            "global": false,
+            "privileged": false,
+            "return_values_reuse": "DontUse"
+          },
+          "lines": 5,
+          "methods": [
+            {
+              "name": "Получить",
+              "kind": "function",
+              "export": true,
+              "is_async": false,
+              "line_start": 1,
+              "line_end": 5,
+              "name_line": 1,
+              "header_end_line": 1,
+              "compilation_branches": {},
+              "name_col": 8,
+              "params": [
+                "Значение",
+                "Параметры"
+              ],
+              "annotations": [
+                {
+                  "name": "НаСервере",
+                  "argument": "Аргумент"
+                }
+              ],
+              "extension_hook": false,
+              "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "signature_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "body_sketch": [
+                1,
+                2,
+                3
+              ],
+              "module_vars_used": [
+                "Кеш"
+              ],
+              "parameters": [
+                {
+                  "name": "Значение",
+                  "by_value": false,
+                  "default": null
+                },
+                {
+                  "name": "Параметры",
+                  "by_value": false,
+                  "default": null
+                }
+              ],
+              "regions": [],
+              "visibility": "none",
+              "context": "unspecified",
+              "calls_proceed": false,
+              "complexity": 1,
+              "loops": []
+            }
+          ],
+          "module_vars": [
+            {
+              "name": "Кеш",
+              "export": false,
+              "line": 1
+            }
+          ],
+          "has_body": false,
+          "data_objects": []
+        }
+      ],
+      "edges": [],
+      "unresolved": [],
+      "unparsed": [],
+      "discrepancies": [],
+      "unclassified_receivers": 1,
+      "subsystems": [],
+      "object_belongings": {}
+    },
+    "head_metrics": {
+      "modules": [
+        {
+          "module": "Расширение:CommonModule.Заплаты",
+          "ce": 0,
+          "ce_sites": 0,
+          "ce_external": 0,
+          "ce_by_name": 0,
+          "ca_files": 0,
+          "ca_sites": 0,
+          "ca_test_files": 0,
+          "ca_test_sites": 0,
+          "instability": null,
+          "lcom4": 1,
+          "lcom4_groups": [
+            [
+              "Получить"
+            ]
+          ],
+          "topic_source": "lcom4",
+          "topics": [
+            {
+              "name": "Part 1",
+              "source": "lcom4",
+              "methods": [
+                "Получить"
+              ]
+            }
+          ],
+          "topic_count": 1,
+          "region_topics": 0,
+          "caller_groups": [],
+          "god": false,
+          "lines": 5,
+          "methods": 1,
+          "exports": 1,
+          "callers": [],
+          "callees": [],
+          "externals": [],
+          "unused_exports": [
+            {
+              "method": "Получить",
+              "state": "no_calls"
+            }
+          ],
+          "envy": [],
+          "depth": 0,
+          "depth_next": null,
+          "server_calls": [],
+          "pass_through": 0
+        }
+      ],
+      "cycles": [],
+      "sdp_violations": [],
+      "components": {
+        "coverage": {
+          "subsystems": 0,
+          "components": 0,
+          "containers": 0,
+          "objects": 0,
+          "objects_in_own": 0,
+          "objects_placed": 0,
+          "objects_multi": 0,
+          "objects_container_only": 0,
+          "objects_adopted_only": 0,
+          "objects_none": 0,
+          "modules": 0,
+          "modules_in_own": 0,
+          "modules_placed": 0,
+          "modules_multi": 0
+        },
+        "placements": [],
+        "components": [],
+        "edges": [],
+        "mutual": [],
+        "cycles": [],
+        "contract_violations": [],
+        "containers": [],
+        "unplaced": [],
+        "suggestions": []
+      },
+      "hooks": {
+        "before": 0,
+        "after": 0,
+        "around": 0,
+        "change_and_validate": 0,
+        "around_without_proceed": []
+      }
+    },
+    "base": {
+      "revision": {
+        "sha": "0123456789abcdef",
+        "dirty": false,
+        "label": "base"
+      },
+      "projects": [
+        {
+          "name": "Расширение",
+          "role": "production",
+          "configuration_name": "Расширение",
+          "uuid": "uuid-project",
+          "is_extension": true,
+          "name_prefix": "Расш_"
+        }
+      ],
+      "modules": [
+        {
+          "key": "Расширение:CommonModule.Заплаты",
+          "project": "Расширение",
+          "role": "production",
+          "kind": "common_module",
+          "owner": "CommonModule.Заплаты",
+          "part": null,
+          "name": "Заплаты",
+          "path": "Расширение/src/CommonModules/Заплаты/Module.bsl",
+          "uuid": "uuid-Заплаты",
+          "belonging": "own",
+          "common": {
+            "server": true,
+            "client_managed": false,
+            "client_ordinary": false,
+            "external_connection": false,
+            "server_call": true,
+            "global": false,
+            "privileged": false,
+            "return_values_reuse": "DontUse"
+          },
+          "lines": 5,
+          "methods": [
+            {
+              "name": "Получить",
+              "kind": "function",
+              "export": true,
+              "is_async": false,
+              "line_start": 1,
+              "line_end": 5,
+              "name_line": 1,
+              "header_end_line": 1,
+              "compilation_branches": {},
+              "name_col": 8,
+              "params": [
+                "Значение",
+                "Параметры"
+              ],
+              "annotations": [
+                {
+                  "name": "НаСервере",
+                  "argument": "Аргумент"
+                }
+              ],
+              "extension_hook": false,
+              "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "signature_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "body_sketch": [
+                1,
+                2,
+                3
+              ],
+              "module_vars_used": [
+                "Кеш"
+              ],
+              "parameters": [
+                {
+                  "name": "Значение",
+                  "by_value": false,
+                  "default": null
+                },
+                {
+                  "name": "Параметры",
+                  "by_value": false,
+                  "default": null
+                }
+              ],
+              "regions": [],
+              "visibility": "none",
+              "context": "unspecified",
+              "calls_proceed": false,
+              "complexity": 1,
+              "loops": []
+            }
+          ],
+          "module_vars": [
+            {
+              "name": "Кеш",
+              "export": false,
+              "line": 1
+            }
+          ],
+          "has_body": false,
+          "data_objects": []
+        }
+      ],
+      "edges": [],
+      "unresolved": [],
+      "unparsed": [],
+      "discrepancies": [],
+      "unclassified_receivers": 1,
+      "subsystems": [],
+      "object_belongings": {}
+    },
+    "base_metrics": {
+      "modules": [
+        {
+          "module": "Расширение:CommonModule.Заплаты",
+          "ce": 0,
+          "ce_sites": 0,
+          "ce_external": 0,
+          "ce_by_name": 0,
+          "ca_files": 0,
+          "ca_sites": 0,
+          "ca_test_files": 0,
+          "ca_test_sites": 0,
+          "instability": null,
+          "lcom4": 1,
+          "lcom4_groups": [
+            [
+              "Получить"
+            ]
+          ],
+          "topic_source": "lcom4",
+          "topics": [
+            {
+              "name": "Part 1",
+              "source": "lcom4",
+              "methods": [
+                "Получить"
+              ]
+            }
+          ],
+          "topic_count": 1,
+          "region_topics": 0,
+          "caller_groups": [],
+          "god": false,
+          "lines": 5,
+          "methods": 1,
+          "exports": 1,
+          "callers": [],
+          "callees": [],
+          "externals": [],
+          "unused_exports": [
+            {
+              "method": "Получить",
+              "state": "no_calls"
+            }
+          ],
+          "envy": [],
+          "depth": 0,
+          "depth_next": null,
+          "server_calls": [],
+          "pass_through": 0
+        }
+      ],
+      "cycles": [],
+      "sdp_violations": [],
+      "components": {
+        "coverage": {
+          "subsystems": 0,
+          "components": 0,
+          "containers": 0,
+          "objects": 0,
+          "objects_in_own": 0,
+          "objects_placed": 0,
+          "objects_multi": 0,
+          "objects_container_only": 0,
+          "objects_adopted_only": 0,
+          "objects_none": 0,
+          "modules": 0,
+          "modules_in_own": 0,
+          "modules_placed": 0,
+          "modules_multi": 0
+        },
+        "placements": [],
+        "components": [],
+        "edges": [],
+        "mutual": [],
+        "cycles": [],
+        "contract_violations": [],
+        "containers": [],
+        "unplaced": [],
+        "suggestions": []
+      },
+      "hooks": {
+        "before": 0,
+        "after": 0,
+        "around": 0,
+        "change_and_validate": 0,
+        "around_without_proceed": []
+      }
+    },
+    "diff": {
+      "subsystems_renamed": [],
+      "modules_added": [],
+      "modules_removed": [],
+      "modules_renamed": [],
+      "modules_split": [],
+      "modules_changed": [],
+      "methods_moved": [],
+      "edges_added": [],
+      "edges_removed": [],
+      "sites_added": [],
+      "sites_removed": [],
+      "cycles_added": [],
+      "cycles_removed": [],
+      "metric_deltas": [],
+      "removed_calls": [],
+      "exports_changed": [],
+      "unresolved_added": [],
+      "methods_added": [],
+      "methods_renamed": [],
+      "methods_changed": [],
+      "hooks_changed": []
+    },
+    "query": null,
+    "findings": [],
+    "checks": [
+      {
+        "id": "removed-call",
+        "text": "No calls to removed methods or modules."
+      },
+      {
+        "id": "new-cycle",
+        "text": "No new dependency cycles."
+      },
+      {
+        "id": "modules",
+        "text": "No new or removed modules."
+      },
+      {
+        "id": "parse",
+        "text": "All files parsed. No unexplained discrepancies between sources."
+      }
+    ],
+    "summary": {
+      "modules": 1,
+      "methods": 1,
+      "edges": 0,
+      "cycles": 0,
+      "unresolved": 0,
+      "unparsed": 0,
+      "discrepancies_unexplained": 0,
+      "findings_info": 0,
+      "findings_warn": 0,
+      "findings_block": 0,
+      "exit_code": 0,
+      "exit_reason": "no findings"
+    },
+    "history": null,
+    "history_note": null
+  },
+  "info": {
+    "schema_version": "1.1.0",
+    "tool": {
+      "analyzer_version": "0.2.0",
+      "bsl_ls_version": "1.1.0-rc.10",
+      "java_version": "21"
+    },
+    "mode": "diff",
+    "run_mode": "block",
+    "settings": {
+      "file": "bsl-architect.toml",
+      "effective": {
+        "projects": {
+          "test_masks": [
+            "yaxunit",
+            "*tests*",
+            "*тест*"
+          ],
+          "exclude": []
+        },
+        "thresholds": {
+          "ce": 6,
+          "module_lines": 1000,
+          "topics": 1,
+          "cohesion_yellow": 2,
+          "cohesion_red": 4,
+          "server_calls": 3,
+          "complexity": 20
+        },
+        "thresholds_test": {
+          "ce": 9,
+          "module_lines": 0,
+          "topics": null
+        },
+        "rules": {
+          "ce": "warn",
+          "dynamic-call": "info",
+          "export-changed": "info",
+          "module-size": "warn",
+          "new-cycle": "warn",
+          "removed-call": "block",
+          "source-discrepancy": "warn",
+          "topics": "warn",
+          "unparsed-file": "warn",
+          "unused-export": "warn",
+          "subsystem-cohesion": "warn",
+          "subsystem-suggestion": "info",
+          "no-subsystem": "warn"
+        },
+        "public_api": [],
+        "topics": [],
+        "dynamic": {
+          "module_accessors": [
+            "ОбщегоНазначения.ОбщийМодуль",
+            "ОбщегоНазначенияКлиент.ОбщийМодуль",
+            "ОбщегоНазначенияКлиентСервер.ОбщийМодуль",
+            "CommonUse.CommonModule",
+            "Common.CommonModule",
+            "CommonClient.CommonModule"
+          ]
+        },
+        "by_name": {
+          "functions": [
+            {
+              "function": "ОбщегоНазначения.ВыполнитьМетодКонфигурации",
+              "argument": 0
+            },
+            {
+              "function": "ДлительныеОперации.ВыполнитьВФоне",
+              "argument": 0
+            },
+            {
+              "function": "ДлительныеОперации.ВыполнитьФункцию",
+              "argument": 1
+            },
+            {
+              "function": "ДлительныеОперации.ВыполнитьПроцедуру",
+              "argument": 1
+            },
+            {
+              "function": "ФоновыеЗадания.Выполнить",
+              "argument": 0
+            }
+          ],
+          "properties": [
+            "Процедура",
+            "Procedure",
+            "ИмяМетода"
+          ],
+          "any_literal": false
+        },
+        "external": {
+          "modules": []
+        },
+        "lsp": {
+          "pipeline": 32,
+          "jvm_args": [],
+          "startup_timeout_s": 600,
+          "request_timeout_s": 120,
+          "max_passes": 5
+        },
+        "architecture": {
+          "groups": [],
+          "layers": [],
+          "forbidden": [],
+          "independent": [],
+          "only_through": []
+        },
+        "history": {
+          "enabled": true,
+          "months": 12,
+          "max_files_per_commit": 50,
+          "max_objects_per_commit": 20,
+          "task_digits_min": 4,
+          "task_digits_max": 6
+        },
+        "components": {
+          "shared_data_max_users": 5,
+          "min_objects": 4,
+          "min_group": 2,
+          "cohesive_share": 0.6,
+          "dump_share": 0.4,
+          "interface_only": [],
+          "suggest_min_objects": 5,
+          "suggest_min_shared_callers": 2,
+          "suggest_min_sites": 5,
+          "suggest_min_share": 0.3,
+          "suggest_covered_share": 0.8,
+          "ignore_suggestions": [],
+          "hint_min_sites": 3,
+          "exempt": [],
+          "container_is_placement": false,
+          "generic_stems": [
+            "Настройки",
+            "Настройка",
+            "Обработка",
+            "Обновление",
+            "Выгрузка",
+            "Загрузка",
+            "Обмен",
+            "Работа",
+            "Получение",
+            "Создание",
+            "Заполнение",
+            "Проверка",
+            "Общий",
+            "Общие",
+            "Общего",
+            "Сервис",
+            "Утилиты",
+            "Интеграция"
+          ]
+        }
+      },
+      "deviations": []
+    },
+    "head": {
+      "revision": {
+        "sha": "fedcba9876543210",
+        "dirty": false,
+        "label": "head"
+      },
+      "projects": [
+        {
+          "name": "Расширение",
+          "role": "production",
+          "configuration_name": "Расширение",
+          "uuid": "uuid-project",
+          "is_extension": true,
+          "name_prefix": "Расш_"
+        }
+      ],
+      "modules": [
+        {
+          "key": "Расширение:CommonModule.Заплаты",
+          "project": "Расширение",
+          "role": "production",
+          "kind": "common_module",
+          "owner": "CommonModule.Заплаты",
+          "part": null,
+          "name": "Заплаты",
+          "path": "Расширение/src/CommonModules/Заплаты/Module.bsl",
+          "uuid": "uuid-Заплаты",
+          "belonging": "own",
+          "common": {
+            "server": true,
+            "client_managed": false,
+            "client_ordinary": false,
+            "external_connection": false,
+            "server_call": true,
+            "global": false,
+            "privileged": false,
+            "return_values_reuse": "DontUse"
+          },
+          "lines": 5,
+          "methods": [
+            {
+              "name": "Получить",
+              "kind": "function",
+              "export": true,
+              "is_async": false,
+              "line_start": 1,
+              "line_end": 5,
+              "name_line": 1,
+              "header_end_line": 1,
+              "compilation_branches": {},
+              "name_col": 8,
+              "params": [
+                "Значение",
+                "Параметры"
+              ],
+              "annotations": [
+                {
+                  "name": "НаСервере",
+                  "argument": "Аргумент"
+                }
+              ],
+              "extension_hook": false,
+              "body_hash": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+              "signature_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "body_sketch": [
+                1,
+                2,
+                3
+              ],
+              "module_vars_used": [
+                "Кеш"
+              ],
+              "parameters": [
+                {
+                  "name": "Значение",
+                  "by_value": false,
+                  "default": null
+                },
+                {
+                  "name": "Параметры",
+                  "by_value": false,
+                  "default": null
+                }
+              ],
+              "regions": [],
+              "visibility": "none",
+              "context": "unspecified",
+              "calls_proceed": false,
+              "complexity": 1,
+              "loops": []
+            }
+          ],
+          "module_vars": [
+            {
+              "name": "Кеш",
+              "export": false,
+              "line": 1
+            }
+          ],
+          "has_body": false,
+          "data_objects": []
+        }
+      ],
+      "edges": [],
+      "unresolved": [
+        {
+          "kind": "eval",
+          "module": "Расширение:CommonModule.Заплаты",
+          "method": "Получить",
+          "file": "Расширение/src/CommonModules/Заплаты/Module.bsl",
+          "line": 4,
+          "accessor": null,
+          "literal_module": null
+        }
+      ],
+      "unparsed": [],
+      "discrepancies": [],
+      "unclassified_receivers": 1,
+      "subsystems": [],
+      "object_belongings": {}
+    },
+    "head_metrics": {
+      "modules": [
+        {
+          "module": "Расширение:CommonModule.Заплаты",
+          "ce": 0,
+          "ce_sites": 0,
+          "ce_external": 0,
+          "ce_by_name": 0,
+          "ca_files": 0,
+          "ca_sites": 0,
+          "ca_test_files": 0,
+          "ca_test_sites": 0,
+          "instability": null,
+          "lcom4": 1,
+          "lcom4_groups": [
+            [
+              "Получить"
+            ]
+          ],
+          "topic_source": "lcom4",
+          "topics": [
+            {
+              "name": "Part 1",
+              "source": "lcom4",
+              "methods": [
+                "Получить"
+              ]
+            }
+          ],
+          "topic_count": 1,
+          "region_topics": 0,
+          "caller_groups": [],
+          "god": false,
+          "lines": 5,
+          "methods": 1,
+          "exports": 1,
+          "callers": [],
+          "callees": [],
+          "externals": [],
+          "unused_exports": [
+            {
+              "method": "Получить",
+              "state": "no_calls"
+            }
+          ],
+          "envy": [],
+          "depth": 0,
+          "depth_next": null,
+          "server_calls": [],
+          "pass_through": 0
+        }
+      ],
+      "cycles": [],
+      "sdp_violations": [],
+      "components": {
+        "coverage": {
+          "subsystems": 0,
+          "components": 0,
+          "containers": 0,
+          "objects": 0,
+          "objects_in_own": 0,
+          "objects_placed": 0,
+          "objects_multi": 0,
+          "objects_container_only": 0,
+          "objects_adopted_only": 0,
+          "objects_none": 0,
+          "modules": 0,
+          "modules_in_own": 0,
+          "modules_placed": 0,
+          "modules_multi": 0
+        },
+        "placements": [],
+        "components": [],
+        "edges": [],
+        "mutual": [],
+        "cycles": [],
+        "contract_violations": [],
+        "containers": [],
+        "unplaced": [],
+        "suggestions": []
+      },
+      "hooks": {
+        "before": 0,
+        "after": 0,
+        "around": 0,
+        "change_and_validate": 0,
+        "around_without_proceed": []
+      }
+    },
+    "base": {
+      "revision": {
+        "sha": "0123456789abcdef",
+        "dirty": false,
+        "label": "base"
+      },
+      "projects": [
+        {
+          "name": "Расширение",
+          "role": "production",
+          "configuration_name": "Расширение",
+          "uuid": "uuid-project",
+          "is_extension": true,
+          "name_prefix": "Расш_"
+        }
+      ],
+      "modules": [
+        {
+          "key": "Расширение:CommonModule.Заплаты",
+          "project": "Расширение",
+          "role": "production",
+          "kind": "common_module",
+          "owner": "CommonModule.Заплаты",
+          "part": null,
+          "name": "Заплаты",
+          "path": "Расширение/src/CommonModules/Заплаты/Module.bsl",
+          "uuid": "uuid-Заплаты",
+          "belonging": "own",
+          "common": {
+            "server": true,
+            "client_managed": false,
+            "client_ordinary": false,
+            "external_connection": false,
+            "server_call": true,
+            "global": false,
+            "privileged": false,
+            "return_values_reuse": "DontUse"
+          },
+          "lines": 5,
+          "methods": [
+            {
+              "name": "Получить",
+              "kind": "function",
+              "export": true,
+              "is_async": false,
+              "line_start": 1,
+              "line_end": 5,
+              "name_line": 1,
+              "header_end_line": 1,
+              "compilation_branches": {},
+              "name_col": 8,
+              "params": [
+                "Значение",
+                "Параметры"
+              ],
+              "annotations": [
+                {
+                  "name": "НаСервере",
+                  "argument": "Аргумент"
+                }
+              ],
+              "extension_hook": false,
+              "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "signature_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "body_sketch": [
+                1,
+                2,
+                3
+              ],
+              "module_vars_used": [
+                "Кеш"
+              ],
+              "parameters": [
+                {
+                  "name": "Значение",
+                  "by_value": false,
+                  "default": null
+                },
+                {
+                  "name": "Параметры",
+                  "by_value": false,
+                  "default": null
+                }
+              ],
+              "regions": [],
+              "visibility": "none",
+              "context": "unspecified",
+              "calls_proceed": false,
+              "complexity": 1,
+              "loops": []
+            }
+          ],
+          "module_vars": [
+            {
+              "name": "Кеш",
+              "export": false,
+              "line": 1
+            }
+          ],
+          "has_body": false,
+          "data_objects": []
+        }
+      ],
+      "edges": [],
+      "unresolved": [],
+      "unparsed": [],
+      "discrepancies": [],
+      "unclassified_receivers": 1,
+      "subsystems": [],
+      "object_belongings": {}
+    },
+    "base_metrics": {
+      "modules": [
+        {
+          "module": "Расширение:CommonModule.Заплаты",
+          "ce": 0,
+          "ce_sites": 0,
+          "ce_external": 0,
+          "ce_by_name": 0,
+          "ca_files": 0,
+          "ca_sites": 0,
+          "ca_test_files": 0,
+          "ca_test_sites": 0,
+          "instability": null,
+          "lcom4": 1,
+          "lcom4_groups": [
+            [
+              "Получить"
+            ]
+          ],
+          "topic_source": "lcom4",
+          "topics": [
+            {
+              "name": "Part 1",
+              "source": "lcom4",
+              "methods": [
+                "Получить"
+              ]
+            }
+          ],
+          "topic_count": 1,
+          "region_topics": 0,
+          "caller_groups": [],
+          "god": false,
+          "lines": 5,
+          "methods": 1,
+          "exports": 1,
+          "callers": [],
+          "callees": [],
+          "externals": [],
+          "unused_exports": [
+            {
+              "method": "Получить",
+              "state": "no_calls"
+            }
+          ],
+          "envy": [],
+          "depth": 0,
+          "depth_next": null,
+          "server_calls": [],
+          "pass_through": 0
+        }
+      ],
+      "cycles": [],
+      "sdp_violations": [],
+      "components": {
+        "coverage": {
+          "subsystems": 0,
+          "components": 0,
+          "containers": 0,
+          "objects": 0,
+          "objects_in_own": 0,
+          "objects_placed": 0,
+          "objects_multi": 0,
+          "objects_container_only": 0,
+          "objects_adopted_only": 0,
+          "objects_none": 0,
+          "modules": 0,
+          "modules_in_own": 0,
+          "modules_placed": 0,
+          "modules_multi": 0
+        },
+        "placements": [],
+        "components": [],
+        "edges": [],
+        "mutual": [],
+        "cycles": [],
+        "contract_violations": [],
+        "containers": [],
+        "unplaced": [],
+        "suggestions": []
+      },
+      "hooks": {
+        "before": 0,
+        "after": 0,
+        "around": 0,
+        "change_and_validate": 0,
+        "around_without_proceed": []
+      }
+    },
+    "diff": {
+      "subsystems_renamed": [],
+      "modules_added": [],
+      "modules_removed": [],
+      "modules_renamed": [],
+      "modules_split": [],
+      "modules_changed": [
+        "Расширение:CommonModule.Заплаты"
+      ],
+      "methods_moved": [],
+      "edges_added": [],
+      "edges_removed": [],
+      "sites_added": [],
+      "sites_removed": [],
+      "cycles_added": [],
+      "cycles_removed": [],
+      "metric_deltas": [
+        {
+          "relation": "changed",
+          "base_module": "Расширение:CommonModule.Заплаты",
+          "head_module": "Расширение:CommonModule.Заплаты",
+          "base": {
+            "module": "Расширение:CommonModule.Заплаты",
+            "ce": 0,
+            "ce_sites": 0,
+            "ce_external": 0,
+            "ce_by_name": 0,
+            "ca_files": 0,
+            "ca_sites": 0,
+            "ca_test_files": 0,
+            "ca_test_sites": 0,
+            "instability": null,
+            "lcom4": 1,
+            "lcom4_groups": [
+              [
+                "Получить"
+              ]
+            ],
+            "topic_source": "lcom4",
+            "topics": [
+              {
+                "name": "Part 1",
+                "source": "lcom4",
+                "methods": [
+                  "Получить"
+                ]
+              }
+            ],
+            "topic_count": 1,
+            "region_topics": 0,
+            "caller_groups": [],
+            "god": false,
+            "lines": 5,
+            "methods": 1,
+            "exports": 1,
+            "callers": [],
+            "callees": [],
+            "externals": [],
+            "unused_exports": [
+              {
+                "method": "Получить",
+                "state": "no_calls"
+              }
+            ],
+            "envy": [],
+            "depth": 0,
+            "depth_next": null,
+            "server_calls": [],
+            "pass_through": 0
+          },
+          "head": {
+            "module": "Расширение:CommonModule.Заплаты",
+            "ce": 0,
+            "ce_sites": 0,
+            "ce_external": 0,
+            "ce_by_name": 0,
+            "ca_files": 0,
+            "ca_sites": 0,
+            "ca_test_files": 0,
+            "ca_test_sites": 0,
+            "instability": null,
+            "lcom4": 1,
+            "lcom4_groups": [
+              [
+                "Получить"
+              ]
+            ],
+            "topic_source": "lcom4",
+            "topics": [
+              {
+                "name": "Part 1",
+                "source": "lcom4",
+                "methods": [
+                  "Получить"
+                ]
+              }
+            ],
+            "topic_count": 1,
+            "region_topics": 0,
+            "caller_groups": [],
+            "god": false,
+            "lines": 5,
+            "methods": 1,
+            "exports": 1,
+            "callers": [],
+            "callees": [],
+            "externals": [],
+            "unused_exports": [
+              {
+                "method": "Получить",
+                "state": "no_calls"
+              }
+            ],
+            "envy": [],
+            "depth": 0,
+            "depth_next": null,
+            "server_calls": [],
+            "pass_through": 0
+          }
+        }
+      ],
+      "removed_calls": [],
+      "exports_changed": [],
+      "unresolved_added": [
+        {
+          "kind": "eval",
+          "module": "Расширение:CommonModule.Заплаты",
+          "method": "Получить",
+          "file": "Расширение/src/CommonModules/Заплаты/Module.bsl",
+          "line": 4,
+          "accessor": null,
+          "literal_module": null
+        }
+      ],
+      "methods_added": [],
+      "methods_renamed": [],
+      "methods_changed": [],
+      "hooks_changed": []
+    },
+    "query": null,
+    "findings": [
+      {
+        "rule": "dynamic-call",
+        "level": "info",
+        "module": "Расширение:CommonModule.Заплаты",
+        "title": "new call cannot be checked statically",
+        "advice": "check the module and method names manually or replace the dynamic call with a direct call.",
+        "message": "Module `Заплаты`, line 4: new dynamic call - Eval.",
+        "sites": [
+          {
+            "file": "Расширение/src/CommonModules/Заплаты/Module.bsl",
+            "line": 4
+          }
+        ],
+        "value": null,
+        "base_value": null,
+        "threshold": null
+      }
+    ],
+    "checks": [
+      {
+        "id": "removed-call",
+        "text": "No calls to removed methods or modules."
+      },
+      {
+        "id": "new-cycle",
+        "text": "No new dependency cycles."
+      },
+      {
+        "id": "modules",
+        "text": "No new or removed modules."
+      },
+      {
+        "id": "parse",
+        "text": "All files parsed. No unexplained discrepancies between sources."
+      }
+    ],
+    "summary": {
+      "modules": 1,
+      "methods": 1,
+      "edges": 0,
+      "cycles": 0,
+      "unresolved": 1,
+      "unparsed": 0,
+      "discrepancies_unexplained": 0,
+      "findings_info": 1,
+      "findings_warn": 0,
+      "findings_block": 0,
+      "exit_code": 0,
+      "exit_reason": "no findings"
+    },
+    "history": null,
+    "history_note": null
+  },
+  "partial": {
+    "schema_version": "1.1.0",
+    "tool": {
+      "analyzer_version": "0.2.0",
+      "bsl_ls_version": "1.1.0-rc.10",
+      "java_version": "21"
+    },
+    "mode": "diff",
+    "run_mode": "block",
+    "settings": {
+      "file": "bsl-architect.toml",
+      "effective": {
+        "projects": {
+          "test_masks": [
+            "yaxunit",
+            "*tests*",
+            "*тест*"
+          ],
+          "exclude": []
+        },
+        "thresholds": {
+          "ce": 6,
+          "module_lines": 1000,
+          "topics": 1,
+          "cohesion_yellow": 2,
+          "cohesion_red": 4,
+          "server_calls": 3,
+          "complexity": 20
+        },
+        "thresholds_test": {
+          "ce": 9,
+          "module_lines": 0,
+          "topics": null
+        },
+        "rules": {
+          "ce": "warn",
+          "dynamic-call": "info",
+          "export-changed": "info",
+          "module-size": "warn",
+          "new-cycle": "warn",
+          "removed-call": "block",
+          "source-discrepancy": "warn",
+          "topics": "warn",
+          "unparsed-file": "warn",
+          "unused-export": "warn",
+          "subsystem-cohesion": "warn",
+          "subsystem-suggestion": "info",
+          "no-subsystem": "warn"
+        },
+        "public_api": [],
+        "topics": [],
+        "dynamic": {
+          "module_accessors": [
+            "ОбщегоНазначения.ОбщийМодуль",
+            "ОбщегоНазначенияКлиент.ОбщийМодуль",
+            "ОбщегоНазначенияКлиентСервер.ОбщийМодуль",
+            "CommonUse.CommonModule",
+            "Common.CommonModule",
+            "CommonClient.CommonModule"
+          ]
+        },
+        "by_name": {
+          "functions": [
+            {
+              "function": "ОбщегоНазначения.ВыполнитьМетодКонфигурации",
+              "argument": 0
+            },
+            {
+              "function": "ДлительныеОперации.ВыполнитьВФоне",
+              "argument": 0
+            },
+            {
+              "function": "ДлительныеОперации.ВыполнитьФункцию",
+              "argument": 1
+            },
+            {
+              "function": "ДлительныеОперации.ВыполнитьПроцедуру",
+              "argument": 1
+            },
+            {
+              "function": "ФоновыеЗадания.Выполнить",
+              "argument": 0
+            }
+          ],
+          "properties": [
+            "Процедура",
+            "Procedure",
+            "ИмяМетода"
+          ],
+          "any_literal": false
+        },
+        "external": {
+          "modules": []
+        },
+        "lsp": {
+          "pipeline": 32,
+          "jvm_args": [],
+          "startup_timeout_s": 600,
+          "request_timeout_s": 120,
+          "max_passes": 5
+        },
+        "architecture": {
+          "groups": [],
+          "layers": [],
+          "forbidden": [],
+          "independent": [],
+          "only_through": []
+        },
+        "history": {
+          "enabled": true,
+          "months": 12,
+          "max_files_per_commit": 50,
+          "max_objects_per_commit": 20,
+          "task_digits_min": 4,
+          "task_digits_max": 6
+        },
+        "components": {
+          "shared_data_max_users": 5,
+          "min_objects": 4,
+          "min_group": 2,
+          "cohesive_share": 0.6,
+          "dump_share": 0.4,
+          "interface_only": [],
+          "suggest_min_objects": 5,
+          "suggest_min_shared_callers": 2,
+          "suggest_min_sites": 5,
+          "suggest_min_share": 0.3,
+          "suggest_covered_share": 0.8,
+          "ignore_suggestions": [],
+          "hint_min_sites": 3,
+          "exempt": [],
+          "container_is_placement": false,
+          "generic_stems": [
+            "Настройки",
+            "Настройка",
+            "Обработка",
+            "Обновление",
+            "Выгрузка",
+            "Загрузка",
+            "Обмен",
+            "Работа",
+            "Получение",
+            "Создание",
+            "Заполнение",
+            "Проверка",
+            "Общий",
+            "Общие",
+            "Общего",
+            "Сервис",
+            "Утилиты",
+            "Интеграция"
+          ]
+        }
+      },
+      "deviations": []
+    },
+    "head": {
+      "revision": {
+        "sha": "fedcba9876543210",
+        "dirty": false,
+        "label": "head"
+      },
+      "projects": [
+        {
+          "name": "Расширение",
+          "role": "production",
+          "configuration_name": "Расширение",
+          "uuid": "uuid-project",
+          "is_extension": true,
+          "name_prefix": "Расш_"
+        }
+      ],
+      "modules": [
+        {
+          "key": "Расширение:CommonModule.Заплаты",
+          "project": "Расширение",
+          "role": "production",
+          "kind": "common_module",
+          "owner": "CommonModule.Заплаты",
+          "part": null,
+          "name": "Заплаты",
+          "path": "Расширение/src/CommonModules/Заплаты/Module.bsl",
+          "uuid": "uuid-Заплаты",
+          "belonging": "own",
+          "common": {
+            "server": true,
+            "client_managed": false,
+            "client_ordinary": false,
+            "external_connection": false,
+            "server_call": true,
+            "global": false,
+            "privileged": false,
+            "return_values_reuse": "DontUse"
+          },
+          "lines": 5,
+          "methods": [
+            {
+              "name": "Получить",
+              "kind": "function",
+              "export": true,
+              "is_async": false,
+              "line_start": 1,
+              "line_end": 5,
+              "name_line": 1,
+              "header_end_line": 1,
+              "compilation_branches": {},
+              "name_col": 8,
+              "params": [
+                "Значение",
+                "Параметры"
+              ],
+              "annotations": [
+                {
+                  "name": "НаСервере",
+                  "argument": "Аргумент"
+                }
+              ],
+              "extension_hook": false,
+              "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "signature_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "body_sketch": [
+                1,
+                2,
+                3
+              ],
+              "module_vars_used": [
+                "Кеш"
+              ],
+              "parameters": [
+                {
+                  "name": "Значение",
+                  "by_value": false,
+                  "default": null
+                },
+                {
+                  "name": "Параметры",
+                  "by_value": false,
+                  "default": null
+                }
+              ],
+              "regions": [],
+              "visibility": "none",
+              "context": "unspecified",
+              "calls_proceed": false,
+              "complexity": 1,
+              "loops": []
+            }
+          ],
+          "module_vars": [
+            {
+              "name": "Кеш",
+              "export": false,
+              "line": 1
+            }
+          ],
+          "has_body": false,
+          "data_objects": []
+        }
+      ],
+      "edges": [],
+      "unresolved": [],
+      "unparsed": [
+        {
+          "file": "Ошибка.bsl",
+          "line": null,
+          "reason": "Unterminated string literal"
+        }
+      ],
+      "discrepancies": [],
+      "unclassified_receivers": 1,
+      "subsystems": [],
+      "object_belongings": {}
+    },
+    "head_metrics": {
+      "modules": [
+        {
+          "module": "Расширение:CommonModule.Заплаты",
+          "ce": 0,
+          "ce_sites": 0,
+          "ce_external": 0,
+          "ce_by_name": 0,
+          "ca_files": 0,
+          "ca_sites": 0,
+          "ca_test_files": 0,
+          "ca_test_sites": 0,
+          "instability": null,
+          "lcom4": 1,
+          "lcom4_groups": [
+            [
+              "Получить"
+            ]
+          ],
+          "topic_source": "lcom4",
+          "topics": [
+            {
+              "name": "Part 1",
+              "source": "lcom4",
+              "methods": [
+                "Получить"
+              ]
+            }
+          ],
+          "topic_count": 1,
+          "region_topics": 0,
+          "caller_groups": [],
+          "god": false,
+          "lines": 5,
+          "methods": 1,
+          "exports": 1,
+          "callers": [],
+          "callees": [],
+          "externals": [],
+          "unused_exports": [
+            {
+              "method": "Получить",
+              "state": "no_calls"
+            }
+          ],
+          "envy": [],
+          "depth": 0,
+          "depth_next": null,
+          "server_calls": [],
+          "pass_through": 0
+        }
+      ],
+      "cycles": [],
+      "sdp_violations": [],
+      "components": {
+        "coverage": {
+          "subsystems": 0,
+          "components": 0,
+          "containers": 0,
+          "objects": 0,
+          "objects_in_own": 0,
+          "objects_placed": 0,
+          "objects_multi": 0,
+          "objects_container_only": 0,
+          "objects_adopted_only": 0,
+          "objects_none": 0,
+          "modules": 0,
+          "modules_in_own": 0,
+          "modules_placed": 0,
+          "modules_multi": 0
+        },
+        "placements": [],
+        "components": [],
+        "edges": [],
+        "mutual": [],
+        "cycles": [],
+        "contract_violations": [],
+        "containers": [],
+        "unplaced": [],
+        "suggestions": []
+      },
+      "hooks": {
+        "before": 0,
+        "after": 0,
+        "around": 0,
+        "change_and_validate": 0,
+        "around_without_proceed": []
+      }
+    },
+    "base": {
+      "revision": {
+        "sha": "0123456789abcdef",
+        "dirty": false,
+        "label": "base"
+      },
+      "projects": [
+        {
+          "name": "Расширение",
+          "role": "production",
+          "configuration_name": "Расширение",
+          "uuid": "uuid-project",
+          "is_extension": true,
+          "name_prefix": "Расш_"
+        }
+      ],
+      "modules": [
+        {
+          "key": "Расширение:CommonModule.Заплаты",
+          "project": "Расширение",
+          "role": "production",
+          "kind": "common_module",
+          "owner": "CommonModule.Заплаты",
+          "part": null,
+          "name": "Заплаты",
+          "path": "Расширение/src/CommonModules/Заплаты/Module.bsl",
+          "uuid": "uuid-Заплаты",
+          "belonging": "own",
+          "common": {
+            "server": true,
+            "client_managed": false,
+            "client_ordinary": false,
+            "external_connection": false,
+            "server_call": true,
+            "global": false,
+            "privileged": false,
+            "return_values_reuse": "DontUse"
+          },
+          "lines": 5,
+          "methods": [
+            {
+              "name": "Получить",
+              "kind": "function",
+              "export": true,
+              "is_async": false,
+              "line_start": 1,
+              "line_end": 5,
+              "name_line": 1,
+              "header_end_line": 1,
+              "compilation_branches": {},
+              "name_col": 8,
+              "params": [
+                "Значение",
+                "Параметры"
+              ],
+              "annotations": [
+                {
+                  "name": "НаСервере",
+                  "argument": "Аргумент"
+                }
+              ],
+              "extension_hook": false,
+              "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "signature_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "body_sketch": [
+                1,
+                2,
+                3
+              ],
+              "module_vars_used": [
+                "Кеш"
+              ],
+              "parameters": [
+                {
+                  "name": "Значение",
+                  "by_value": false,
+                  "default": null
+                },
+                {
+                  "name": "Параметры",
+                  "by_value": false,
+                  "default": null
+                }
+              ],
+              "regions": [],
+              "visibility": "none",
+              "context": "unspecified",
+              "calls_proceed": false,
+              "complexity": 1,
+              "loops": []
+            }
+          ],
+          "module_vars": [
+            {
+              "name": "Кеш",
+              "export": false,
+              "line": 1
+            }
+          ],
+          "has_body": false,
+          "data_objects": []
+        }
+      ],
+      "edges": [],
+      "unresolved": [],
+      "unparsed": [],
+      "discrepancies": [],
+      "unclassified_receivers": 1,
+      "subsystems": [],
+      "object_belongings": {}
+    },
+    "base_metrics": {
+      "modules": [
+        {
+          "module": "Расширение:CommonModule.Заплаты",
+          "ce": 0,
+          "ce_sites": 0,
+          "ce_external": 0,
+          "ce_by_name": 0,
+          "ca_files": 0,
+          "ca_sites": 0,
+          "ca_test_files": 0,
+          "ca_test_sites": 0,
+          "instability": null,
+          "lcom4": 1,
+          "lcom4_groups": [
+            [
+              "Получить"
+            ]
+          ],
+          "topic_source": "lcom4",
+          "topics": [
+            {
+              "name": "Part 1",
+              "source": "lcom4",
+              "methods": [
+                "Получить"
+              ]
+            }
+          ],
+          "topic_count": 1,
+          "region_topics": 0,
+          "caller_groups": [],
+          "god": false,
+          "lines": 5,
+          "methods": 1,
+          "exports": 1,
+          "callers": [],
+          "callees": [],
+          "externals": [],
+          "unused_exports": [
+            {
+              "method": "Получить",
+              "state": "no_calls"
+            }
+          ],
+          "envy": [],
+          "depth": 0,
+          "depth_next": null,
+          "server_calls": [],
+          "pass_through": 0
+        }
+      ],
+      "cycles": [],
+      "sdp_violations": [],
+      "components": {
+        "coverage": {
+          "subsystems": 0,
+          "components": 0,
+          "containers": 0,
+          "objects": 0,
+          "objects_in_own": 0,
+          "objects_placed": 0,
+          "objects_multi": 0,
+          "objects_container_only": 0,
+          "objects_adopted_only": 0,
+          "objects_none": 0,
+          "modules": 0,
+          "modules_in_own": 0,
+          "modules_placed": 0,
+          "modules_multi": 0
+        },
+        "placements": [],
+        "components": [],
+        "edges": [],
+        "mutual": [],
+        "cycles": [],
+        "contract_violations": [],
+        "containers": [],
+        "unplaced": [],
+        "suggestions": []
+      },
+      "hooks": {
+        "before": 0,
+        "after": 0,
+        "around": 0,
+        "change_and_validate": 0,
+        "around_without_proceed": []
+      }
+    },
+    "diff": {
+      "subsystems_renamed": [],
+      "modules_added": [],
+      "modules_removed": [],
+      "modules_renamed": [],
+      "modules_split": [],
+      "modules_changed": [],
+      "methods_moved": [],
+      "edges_added": [],
+      "edges_removed": [],
+      "sites_added": [],
+      "sites_removed": [],
+      "cycles_added": [],
+      "cycles_removed": [],
+      "metric_deltas": [],
+      "removed_calls": [],
+      "exports_changed": [],
+      "unresolved_added": [],
+      "methods_added": [],
+      "methods_renamed": [],
+      "methods_changed": [],
+      "hooks_changed": []
+    },
+    "query": null,
+    "findings": [
+      {
+        "rule": "unparsed-file",
+        "level": "warn",
+        "module": null,
+        "title": "could not parse file",
+        "advice": "fix the parse error and rerun the analysis.",
+        "message": "Could not parse file `Ошибка.bsl`: Unterminated string literal.",
+        "sites": [],
+        "value": null,
+        "base_value": null,
+        "threshold": null
+      }
+    ],
+    "checks": [],
+    "summary": {
+      "modules": 1,
+      "methods": 1,
+      "edges": 0,
+      "cycles": 0,
+      "unresolved": 0,
+      "unparsed": 1,
+      "discrepancies_unexplained": 0,
+      "findings_info": 0,
+      "findings_warn": 1,
+      "findings_block": 0,
+      "exit_code": 74,
+      "exit_reason": "Warnings present"
+    },
+    "history": null,
+    "history_note": null
+  },
+  "warnings": {
+    "schema_version": "1.1.0",
+    "tool": {
+      "analyzer_version": "0.2.0",
+      "bsl_ls_version": "1.1.0-rc.10",
+      "java_version": "21"
+    },
+    "mode": "diff",
+    "run_mode": "block",
+    "settings": {
+      "file": "bsl-architect.toml",
+      "effective": {
+        "projects": {
+          "test_masks": [
+            "yaxunit",
+            "*tests*",
+            "*тест*"
+          ],
+          "exclude": []
+        },
+        "thresholds": {
+          "ce": 6,
+          "module_lines": 1000,
+          "topics": 1,
+          "cohesion_yellow": 2,
+          "cohesion_red": 4,
+          "server_calls": 3,
+          "complexity": 20
+        },
+        "thresholds_test": {
+          "ce": 9,
+          "module_lines": 0,
+          "topics": null
+        },
+        "rules": {
+          "ce": "warn",
+          "dynamic-call": "info",
+          "export-changed": "info",
+          "module-size": "warn",
+          "new-cycle": "warn",
+          "removed-call": "block",
+          "source-discrepancy": "warn",
+          "topics": "warn",
+          "unparsed-file": "warn",
+          "unused-export": "warn",
+          "subsystem-cohesion": "warn",
+          "subsystem-suggestion": "info",
+          "no-subsystem": "warn"
+        },
+        "public_api": [],
+        "topics": [],
+        "dynamic": {
+          "module_accessors": [
+            "ОбщегоНазначения.ОбщийМодуль",
+            "ОбщегоНазначенияКлиент.ОбщийМодуль",
+            "ОбщегоНазначенияКлиентСервер.ОбщийМодуль",
+            "CommonUse.CommonModule",
+            "Common.CommonModule",
+            "CommonClient.CommonModule"
+          ]
+        },
+        "by_name": {
+          "functions": [
+            {
+              "function": "ОбщегоНазначения.ВыполнитьМетодКонфигурации",
+              "argument": 0
+            },
+            {
+              "function": "ДлительныеОперации.ВыполнитьВФоне",
+              "argument": 0
+            },
+            {
+              "function": "ДлительныеОперации.ВыполнитьФункцию",
+              "argument": 1
+            },
+            {
+              "function": "ДлительныеОперации.ВыполнитьПроцедуру",
+              "argument": 1
+            },
+            {
+              "function": "ФоновыеЗадания.Выполнить",
+              "argument": 0
+            }
+          ],
+          "properties": [
+            "Процедура",
+            "Procedure",
+            "ИмяМетода"
+          ],
+          "any_literal": false
+        },
+        "external": {
+          "modules": []
+        },
+        "lsp": {
+          "pipeline": 32,
+          "jvm_args": [],
+          "startup_timeout_s": 600,
+          "request_timeout_s": 120,
+          "max_passes": 5
+        },
+        "architecture": {
+          "groups": [],
+          "layers": [],
+          "forbidden": [],
+          "independent": [],
+          "only_through": []
+        },
+        "history": {
+          "enabled": true,
+          "months": 12,
+          "max_files_per_commit": 50,
+          "max_objects_per_commit": 20,
+          "task_digits_min": 4,
+          "task_digits_max": 6
+        },
+        "components": {
+          "shared_data_max_users": 5,
+          "min_objects": 4,
+          "min_group": 2,
+          "cohesive_share": 0.6,
+          "dump_share": 0.4,
+          "interface_only": [],
+          "suggest_min_objects": 5,
+          "suggest_min_shared_callers": 2,
+          "suggest_min_sites": 5,
+          "suggest_min_share": 0.3,
+          "suggest_covered_share": 0.8,
+          "ignore_suggestions": [],
+          "hint_min_sites": 3,
+          "exempt": [],
+          "container_is_placement": false,
+          "generic_stems": [
+            "Настройки",
+            "Настройка",
+            "Обработка",
+            "Обновление",
+            "Выгрузка",
+            "Загрузка",
+            "Обмен",
+            "Работа",
+            "Получение",
+            "Создание",
+            "Заполнение",
+            "Проверка",
+            "Общий",
+            "Общие",
+            "Общего",
+            "Сервис",
+            "Утилиты",
+            "Интеграция"
+          ]
+        }
+      },
+      "deviations": []
+    },
+    "head": {
+      "revision": {
+        "sha": "fedcba9876543210",
+        "dirty": false,
+        "label": "head"
+      },
+      "projects": [
+        {
+          "name": "Расширение",
+          "role": "production",
+          "configuration_name": "Расширение",
+          "uuid": "uuid-project",
+          "is_extension": true,
+          "name_prefix": "Расш_"
+        }
+      ],
+      "modules": [
+        {
+          "key": "Расширение:CommonModule.Заплаты",
+          "project": "Расширение",
+          "role": "production",
+          "kind": "common_module",
+          "owner": "CommonModule.Заплаты",
+          "part": null,
+          "name": "Заплаты",
+          "path": "Расширение/src/CommonModules/Заплаты/Module.bsl",
+          "uuid": "uuid-Заплаты",
+          "belonging": "own",
+          "common": {
+            "server": true,
+            "client_managed": false,
+            "client_ordinary": false,
+            "external_connection": false,
+            "server_call": true,
+            "global": false,
+            "privileged": false,
+            "return_values_reuse": "DontUse"
+          },
+          "lines": 1001,
+          "methods": [
+            {
+              "name": "Получить",
+              "kind": "function",
+              "export": true,
+              "is_async": false,
+              "line_start": 1,
+              "line_end": 5,
+              "name_line": 1,
+              "header_end_line": 1,
+              "compilation_branches": {},
+              "name_col": 8,
+              "params": [
+                "Значение",
+                "Параметры"
+              ],
+              "annotations": [
+                {
+                  "name": "НаСервере",
+                  "argument": "Аргумент"
+                }
+              ],
+              "extension_hook": false,
+              "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "signature_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "body_sketch": [
+                1,
+                2,
+                3
+              ],
+              "module_vars_used": [
+                "Кеш"
+              ],
+              "parameters": [
+                {
+                  "name": "Значение",
+                  "by_value": false,
+                  "default": null
+                },
+                {
+                  "name": "Параметры",
+                  "by_value": false,
+                  "default": null
+                }
+              ],
+              "regions": [],
+              "visibility": "none",
+              "context": "unspecified",
+              "calls_proceed": false,
+              "complexity": 1,
+              "loops": []
+            }
+          ],
+          "module_vars": [
+            {
+              "name": "Кеш",
+              "export": false,
+              "line": 1
+            }
+          ],
+          "has_body": false,
+          "data_objects": []
+        }
+      ],
+      "edges": [],
+      "unresolved": [],
+      "unparsed": [],
+      "discrepancies": [],
+      "unclassified_receivers": 1,
+      "subsystems": [],
+      "object_belongings": {}
+    },
+    "head_metrics": {
+      "modules": [
+        {
+          "module": "Расширение:CommonModule.Заплаты",
+          "ce": 0,
+          "ce_sites": 0,
+          "ce_external": 0,
+          "ce_by_name": 0,
+          "ca_files": 0,
+          "ca_sites": 0,
+          "ca_test_files": 0,
+          "ca_test_sites": 0,
+          "instability": null,
+          "lcom4": 1,
+          "lcom4_groups": [
+            [
+              "Получить"
+            ]
+          ],
+          "topic_source": "lcom4",
+          "topics": [
+            {
+              "name": "Part 1",
+              "source": "lcom4",
+              "methods": [
+                "Получить"
+              ]
+            }
+          ],
+          "topic_count": 1,
+          "region_topics": 0,
+          "caller_groups": [],
+          "god": false,
+          "lines": 1001,
+          "methods": 1,
+          "exports": 1,
+          "callers": [],
+          "callees": [],
+          "externals": [],
+          "unused_exports": [
+            {
+              "method": "Получить",
+              "state": "no_calls"
+            }
+          ],
+          "envy": [],
+          "depth": 0,
+          "depth_next": null,
+          "server_calls": [],
+          "pass_through": 0
+        }
+      ],
+      "cycles": [],
+      "sdp_violations": [],
+      "components": {
+        "coverage": {
+          "subsystems": 0,
+          "components": 0,
+          "containers": 0,
+          "objects": 0,
+          "objects_in_own": 0,
+          "objects_placed": 0,
+          "objects_multi": 0,
+          "objects_container_only": 0,
+          "objects_adopted_only": 0,
+          "objects_none": 0,
+          "modules": 0,
+          "modules_in_own": 0,
+          "modules_placed": 0,
+          "modules_multi": 0
+        },
+        "placements": [],
+        "components": [],
+        "edges": [],
+        "mutual": [],
+        "cycles": [],
+        "contract_violations": [],
+        "containers": [],
+        "unplaced": [],
+        "suggestions": []
+      },
+      "hooks": {
+        "before": 0,
+        "after": 0,
+        "around": 0,
+        "change_and_validate": 0,
+        "around_without_proceed": []
+      }
+    },
+    "base": {
+      "revision": {
+        "sha": "0123456789abcdef",
+        "dirty": false,
+        "label": "base"
+      },
+      "projects": [
+        {
+          "name": "Расширение",
+          "role": "production",
+          "configuration_name": "Расширение",
+          "uuid": "uuid-project",
+          "is_extension": true,
+          "name_prefix": "Расш_"
+        }
+      ],
+      "modules": [
+        {
+          "key": "Расширение:CommonModule.Заплаты",
+          "project": "Расширение",
+          "role": "production",
+          "kind": "common_module",
+          "owner": "CommonModule.Заплаты",
+          "part": null,
+          "name": "Заплаты",
+          "path": "Расширение/src/CommonModules/Заплаты/Module.bsl",
+          "uuid": "uuid-Заплаты",
+          "belonging": "own",
+          "common": {
+            "server": true,
+            "client_managed": false,
+            "client_ordinary": false,
+            "external_connection": false,
+            "server_call": true,
+            "global": false,
+            "privileged": false,
+            "return_values_reuse": "DontUse"
+          },
+          "lines": 5,
+          "methods": [
+            {
+              "name": "Получить",
+              "kind": "function",
+              "export": true,
+              "is_async": false,
+              "line_start": 1,
+              "line_end": 5,
+              "name_line": 1,
+              "header_end_line": 1,
+              "compilation_branches": {},
+              "name_col": 8,
+              "params": [
+                "Значение",
+                "Параметры"
+              ],
+              "annotations": [
+                {
+                  "name": "НаСервере",
+                  "argument": "Аргумент"
+                }
+              ],
+              "extension_hook": false,
+              "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "signature_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "body_sketch": [
+                1,
+                2,
+                3
+              ],
+              "module_vars_used": [
+                "Кеш"
+              ],
+              "parameters": [
+                {
+                  "name": "Значение",
+                  "by_value": false,
+                  "default": null
+                },
+                {
+                  "name": "Параметры",
+                  "by_value": false,
+                  "default": null
+                }
+              ],
+              "regions": [],
+              "visibility": "none",
+              "context": "unspecified",
+              "calls_proceed": false,
+              "complexity": 1,
+              "loops": []
+            }
+          ],
+          "module_vars": [
+            {
+              "name": "Кеш",
+              "export": false,
+              "line": 1
+            }
+          ],
+          "has_body": false,
+          "data_objects": []
+        }
+      ],
+      "edges": [],
+      "unresolved": [],
+      "unparsed": [],
+      "discrepancies": [],
+      "unclassified_receivers": 1,
+      "subsystems": [],
+      "object_belongings": {}
+    },
+    "base_metrics": {
+      "modules": [
+        {
+          "module": "Расширение:CommonModule.Заплаты",
+          "ce": 0,
+          "ce_sites": 0,
+          "ce_external": 0,
+          "ce_by_name": 0,
+          "ca_files": 0,
+          "ca_sites": 0,
+          "ca_test_files": 0,
+          "ca_test_sites": 0,
+          "instability": null,
+          "lcom4": 1,
+          "lcom4_groups": [
+            [
+              "Получить"
+            ]
+          ],
+          "topic_source": "lcom4",
+          "topics": [
+            {
+              "name": "Part 1",
+              "source": "lcom4",
+              "methods": [
+                "Получить"
+              ]
+            }
+          ],
+          "topic_count": 1,
+          "region_topics": 0,
+          "caller_groups": [],
+          "god": false,
+          "lines": 5,
+          "methods": 1,
+          "exports": 1,
+          "callers": [],
+          "callees": [],
+          "externals": [],
+          "unused_exports": [
+            {
+              "method": "Получить",
+              "state": "no_calls"
+            }
+          ],
+          "envy": [],
+          "depth": 0,
+          "depth_next": null,
+          "server_calls": [],
+          "pass_through": 0
+        }
+      ],
+      "cycles": [],
+      "sdp_violations": [],
+      "components": {
+        "coverage": {
+          "subsystems": 0,
+          "components": 0,
+          "containers": 0,
+          "objects": 0,
+          "objects_in_own": 0,
+          "objects_placed": 0,
+          "objects_multi": 0,
+          "objects_container_only": 0,
+          "objects_adopted_only": 0,
+          "objects_none": 0,
+          "modules": 0,
+          "modules_in_own": 0,
+          "modules_placed": 0,
+          "modules_multi": 0
+        },
+        "placements": [],
+        "components": [],
+        "edges": [],
+        "mutual": [],
+        "cycles": [],
+        "contract_violations": [],
+        "containers": [],
+        "unplaced": [],
+        "suggestions": []
+      },
+      "hooks": {
+        "before": 0,
+        "after": 0,
+        "around": 0,
+        "change_and_validate": 0,
+        "around_without_proceed": []
+      }
+    },
+    "diff": {
+      "subsystems_renamed": [],
+      "modules_added": [],
+      "modules_removed": [],
+      "modules_renamed": [],
+      "modules_split": [],
+      "modules_changed": [
+        "Расширение:CommonModule.Заплаты"
+      ],
+      "methods_moved": [],
+      "edges_added": [],
+      "edges_removed": [],
+      "sites_added": [],
+      "sites_removed": [],
+      "cycles_added": [],
+      "cycles_removed": [],
+      "metric_deltas": [
+        {
+          "relation": "changed",
+          "base_module": "Расширение:CommonModule.Заплаты",
+          "head_module": "Расширение:CommonModule.Заплаты",
+          "base": {
+            "module": "Расширение:CommonModule.Заплаты",
+            "ce": 0,
+            "ce_sites": 0,
+            "ce_external": 0,
+            "ce_by_name": 0,
+            "ca_files": 0,
+            "ca_sites": 0,
+            "ca_test_files": 0,
+            "ca_test_sites": 0,
+            "instability": null,
+            "lcom4": 1,
+            "lcom4_groups": [
+              [
+                "Получить"
+              ]
+            ],
+            "topic_source": "lcom4",
+            "topics": [
+              {
+                "name": "Part 1",
+                "source": "lcom4",
+                "methods": [
+                  "Получить"
+                ]
+              }
+            ],
+            "topic_count": 1,
+            "region_topics": 0,
+            "caller_groups": [],
+            "god": false,
+            "lines": 5,
+            "methods": 1,
+            "exports": 1,
+            "callers": [],
+            "callees": [],
+            "externals": [],
+            "unused_exports": [
+              {
+                "method": "Получить",
+                "state": "no_calls"
+              }
+            ],
+            "envy": [],
+            "depth": 0,
+            "depth_next": null,
+            "server_calls": [],
+            "pass_through": 0
+          },
+          "head": {
+            "module": "Расширение:CommonModule.Заплаты",
+            "ce": 0,
+            "ce_sites": 0,
+            "ce_external": 0,
+            "ce_by_name": 0,
+            "ca_files": 0,
+            "ca_sites": 0,
+            "ca_test_files": 0,
+            "ca_test_sites": 0,
+            "instability": null,
+            "lcom4": 1,
+            "lcom4_groups": [
+              [
+                "Получить"
+              ]
+            ],
+            "topic_source": "lcom4",
+            "topics": [
+              {
+                "name": "Part 1",
+                "source": "lcom4",
+                "methods": [
+                  "Получить"
+                ]
+              }
+            ],
+            "topic_count": 1,
+            "region_topics": 0,
+            "caller_groups": [],
+            "god": false,
+            "lines": 1001,
+            "methods": 1,
+            "exports": 1,
+            "callers": [],
+            "callees": [],
+            "externals": [],
+            "unused_exports": [
+              {
+                "method": "Получить",
+                "state": "no_calls"
+              }
+            ],
+            "envy": [],
+            "depth": 0,
+            "depth_next": null,
+            "server_calls": [],
+            "pass_through": 0
+          }
+        }
+      ],
+      "removed_calls": [],
+      "exports_changed": [],
+      "unresolved_added": [],
+      "methods_added": [],
+      "methods_renamed": [],
+      "methods_changed": [],
+      "hooks_changed": []
+    },
+    "query": null,
+    "findings": [
+      {
+        "rule": "module-size",
+        "level": "warn",
+        "module": "Расширение:CommonModule.Заплаты",
+        "title": "module grew too large",
+        "advice": "split the module by responsibility.",
+        "message": "`Заплаты` grew from 5 to 1001 lines, exceeding the threshold of 1000.",
+        "sites": [],
+        "value": 1001,
+        "base_value": 5,
+        "threshold": 1000
+      }
+    ],
+    "checks": [
+      {
+        "id": "removed-call",
+        "text": "No calls to removed methods or modules."
+      },
+      {
+        "id": "new-cycle",
+        "text": "No new dependency cycles."
+      },
+      {
+        "id": "modules",
+        "text": "No new or removed modules."
+      },
+      {
+        "id": "parse",
+        "text": "All files parsed. No unexplained discrepancies between sources."
+      }
+    ],
+    "summary": {
+      "modules": 1,
+      "methods": 1,
+      "edges": 0,
+      "cycles": 0,
+      "unresolved": 0,
+      "unparsed": 0,
+      "discrepancies_unexplained": 0,
+      "findings_info": 0,
+      "findings_warn": 1,
+      "findings_block": 0,
+      "exit_code": 74,
+      "exit_reason": "Warnings present"
+    },
+    "history": null,
+    "history_note": null
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "components_report": {
+    "containers": [],
+    "suggestions": [],
+    "unplaced": [
+      {
+        "object": "Рабочий:CommonModule.Новый",
+        "placement": "none",
+        "hint": null
+      },
+      {
+        "object": "Рабочий:CommonModule.Старый",
+        "placement": "none",
+        "hint": null
+      }
+    ]
+  }
+}

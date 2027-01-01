@@ -1,0 +1,52 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "no-subsystem",
+      "level": "warn",
+      "message": "New object `Помощник` is outside all subsystems. No clear candidate. Choose a subsystem based on the purpose of the object."
+    },
+    {
+      "rule": "no-subsystem",
+      "level": "warn",
+      "message": "New object `Служба` is outside all subsystems. No clear candidate. Choose a subsystem based on the purpose of the object."
+    },
+    {
+      "rule": "no-subsystem",
+      "level": "warn",
+      "message": "New object `Часть` is outside all subsystems. Hint: add to existing subsystem `Прикладная` (by mutual calls)."
+    }
+  ],
+  "components_report": {
+    "suggestions": [],
+    "unplaced": [
+      {
+        "object": "Рабочий:CommonModule.Помощник",
+        "placement": "none",
+        "hint": null
+      },
+      {
+        "object": "Рабочий:CommonModule.Служба",
+        "placement": "none",
+        "hint": null
+      },
+      {
+        "object": "Рабочий:CommonModule.Часть",
+        "placement": "none",
+        "hint": {
+          "target": "Рабочий:Прикладная",
+          "kind": "existing",
+          "sites": 6,
+          "basis": "mutual"
+        }
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "Hint: add to existing subsystem `Прикладная` (by mutual calls)",
+    "New objects (2): `Помощник`, `Служба` are outside all subsystems. No clear candidate. Choose a subsystem based on the purpose of the object.",
+    "Findings to check: 2"
+  ]
+}

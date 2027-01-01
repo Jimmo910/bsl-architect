@@ -1,0 +1,54 @@
+{
+  "command": "diff",
+  "run_mode": "warn",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "module-size",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.ПересёкПорог"
+    },
+    {
+      "rule": "module-size",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Рост100"
+    },
+    {
+      "rule": "module-size",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.НовыйБольшой"
+    }
+  ],
+  "base_metrics": {
+    "Рабочий:CommonModule.МелкийРост": {
+      "lines": 1107
+    },
+    "Рабочий:CommonModule.ПересёкПорог": {
+      "lines": 955
+    },
+    "Рабочий:CommonModule.Рост100": {
+      "lines": 1772
+    },
+    "Рабочий:CommonModule.Рост99": {
+      "lines": 1772
+    }
+  },
+  "metrics": {
+    "Рабочий:CommonModule.МелкийРост": {
+      "lines": 1116
+    },
+    "Рабочий:CommonModule.ПересёкПорог": {
+      "lines": 1113
+    },
+    "Рабочий:CommonModule.Рост100": {
+      "lines": 1872
+    },
+    "Рабочий:CommonModule.Рост99": {
+      "lines": 1871
+    },
+    "Рабочий:CommonModule.НовыйБольшой": {
+      "lines": 1013
+    }
+  }
+}

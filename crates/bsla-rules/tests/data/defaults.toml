@@ -1,0 +1,67 @@
+topics = []
+
+[projects]
+test_masks = ["yaxunit", "*tests*", "*тест*"]
+exclude = []
+
+[thresholds]
+ce = 6
+module_lines = 1000
+topics = 1
+
+[thresholds.test]
+ce = 9
+# topics = 1  # If omitted, this inherits thresholds.topics.
+module_lines = 0
+
+[rules]
+removed-call = "block"
+new-cycle = "warn"
+ce = "warn"
+module-size = "warn"
+unused-export = "info"
+topics = "warn"
+export-changed = "info"
+dynamic-call = "info"
+unparsed-file = "warn"
+source-discrepancy = "warn"
+
+[public_api]
+methods = []
+
+# Topics are empty by default. Remove topics = [] above to use this example.
+# [[topics]]
+# name = "Соединения"
+# modules = ["ПадьЛуг_Заплаты*"]
+# methods = ["*Соединени*"]
+# All three fields are required. Lists may be empty.
+
+[dynamic]
+module_accessors = [
+  "ОбщегоНазначения.ОбщийМодуль",
+  "ОбщегоНазначенияКлиент.ОбщийМодуль",
+  "ОбщегоНазначенияКлиентСервер.ОбщийМодуль",
+  "CommonUse.CommonModule",
+  "Common.CommonModule",
+  "CommonClient.CommonModule",
+]
+
+[by_name]
+functions = [
+  { function = "ОбщегоНазначения.ВыполнитьМетодКонфигурации", argument = 0 },
+  { function = "ДлительныеОперации.ВыполнитьВФоне", argument = 0 },
+  { function = "ДлительныеОперации.ВыполнитьФункцию", argument = 1 },
+  { function = "ДлительныеОперации.ВыполнитьПроцедуру", argument = 1 },
+  { function = "ФоновыеЗадания.Выполнить", argument = 0 },
+]
+properties = ["Процедура", "Procedure", "ИмяМетода"]
+any_literal = false
+
+[external]
+modules = []
+
+[lsp]
+jvm_args = []
+startup_timeout_s = 600
+request_timeout_s = 120
+max_passes = 5

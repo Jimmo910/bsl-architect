@@ -1,0 +1,10 @@
+{
+  "name": "bsla-ci-jsdom",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Pinned jsdom and marked versions for bsl-architect HTML map and comment markup checks (BSLA_HTML_JSDOM, BSLA_GFM_MARKED). See package-lock.json for dependencies.",
+  "dependencies": {
+    "jsdom": "29.1.1",
+    "marked": "17.0.1"
+  }
+}

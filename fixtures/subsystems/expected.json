@@ -1,0 +1,178 @@
+{
+  "command": "analyze",
+  "exit_code": 0,
+  "subsystems": [
+    {
+      "project": "Рабочий",
+      "path": "Базовая",
+      "name": "Базовая",
+      "uuid": "Subsystem-Базовая",
+      "parent": null,
+      "belonging": "adopted",
+      "content": [
+        "CommonModule.Заимствованный",
+        "CommonModule.Смешанный"
+      ],
+      "in_command_interface": true
+    },
+    {
+      "project": "Рабочий",
+      "path": "Корень",
+      "name": "Корень",
+      "uuid": "Subsystem-Корень",
+      "parent": null,
+      "belonging": "own",
+      "content": [
+        "CommonModule.Контейнер",
+        "CommonModule.Смешанный",
+        "Document.Заказ"
+      ],
+      "in_command_interface": true
+    },
+    {
+      "project": "Рабочий",
+      "path": "Корень/Вторая",
+      "name": "Вторая",
+      "uuid": "Subsystem-Вторая",
+      "parent": "Корень",
+      "belonging": "own",
+      "content": [
+        "CommonModule.Общий",
+        "Document.Заказ"
+      ],
+      "in_command_interface": false
+    },
+    {
+      "project": "Рабочий",
+      "path": "Корень/Первая",
+      "name": "Первая",
+      "uuid": "Subsystem-Первая",
+      "parent": "Корень",
+      "belonging": "own",
+      "content": [
+        "CommonModule.Лист",
+        "CommonModule.Общий"
+      ],
+      "in_command_interface": true
+    },
+    {
+      "project": "Рабочий",
+      "path": "Пустая",
+      "name": "Пустая",
+      "uuid": "Subsystem-Пустая",
+      "parent": null,
+      "belonging": "own",
+      "content": [],
+      "in_command_interface": false
+    },
+    {
+      "project": "Рабочий",
+      "path": "Расширение",
+      "name": "Расширение",
+      "uuid": "Subsystem-Расширение",
+      "parent": null,
+      "belonging": "own",
+      "content": [
+        "CommonModule.Расширение"
+      ],
+      "in_command_interface": true
+    }
+  ],
+  "placements": [
+    {
+      "object": "Рабочий:CommonModule.Вне",
+      "components": [],
+      "containers": [],
+      "adopted": [],
+      "placement": "none"
+    },
+    {
+      "object": "Рабочий:CommonModule.Заимствованный",
+      "components": [],
+      "containers": [],
+      "adopted": [
+        "Базовая"
+      ],
+      "placement": "adopted_only"
+    },
+    {
+      "object": "Рабочий:CommonModule.Контейнер",
+      "components": [],
+      "containers": [
+        "Рабочий:Корень"
+      ],
+      "adopted": [],
+      "placement": "container_only"
+    },
+    {
+      "object": "Рабочий:CommonModule.Лист",
+      "components": [
+        "Рабочий:Корень/Первая"
+      ],
+      "containers": [],
+      "adopted": [],
+      "placement": "placed"
+    },
+    {
+      "object": "Рабочий:CommonModule.Общий",
+      "components": [
+        "Рабочий:Корень/Вторая",
+        "Рабочий:Корень/Первая"
+      ],
+      "containers": [],
+      "adopted": [],
+      "placement": "placed"
+    },
+    {
+      "object": "Рабочий:CommonModule.Расширение",
+      "components": [
+        "Рабочий:Расширение"
+      ],
+      "containers": [],
+      "adopted": [],
+      "placement": "placed"
+    },
+    {
+      "object": "Рабочий:CommonModule.Смешанный",
+      "components": [],
+      "containers": [
+        "Рабочий:Корень"
+      ],
+      "adopted": [
+        "Базовая"
+      ],
+      "placement": "container_only"
+    },
+    {
+      "object": "Рабочий:Document.Заказ",
+      "components": [
+        "Рабочий:Корень/Вторая"
+      ],
+      "containers": [
+        "Рабочий:Корень"
+      ],
+      "adopted": [],
+      "placement": "placed"
+    }
+  ],
+  "coverage": {
+    "subsystems": 5,
+    "components": 4,
+    "containers": 1,
+    "objects": 8,
+    "objects_in_own": 6,
+    "objects_placed": 4,
+    "objects_multi": 1,
+    "objects_container_only": 2,
+    "objects_adopted_only": 1,
+    "objects_none": 1,
+    "modules": 10,
+    "modules_in_own": 8,
+    "modules_placed": 6,
+    "modules_multi": 1
+  },
+  "edges": [],
+  "external_edges": [],
+  "unparsed": [],
+  "findings": []
+}

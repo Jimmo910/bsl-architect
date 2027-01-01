@@ -1,0 +1,28 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [
+
+  ],
+  "findings": [
+
+  ],
+  "metrics": {
+    "Рабочий:CommonModule.Сервис": {
+      "caller_groups": [
+        {
+          "methods": [
+            "А",
+            "Б",
+            "В",
+            "Г"
+          ],
+          "callers": [
+            "Рабочий:CommonModule.Второй",
+            "Рабочий:CommonModule.Первый"
+          ]
+        }
+      ]
+    }
+  }
+}

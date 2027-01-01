@@ -1,0 +1,41 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "architecture",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Второй",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Второй/Module.bsl",
+          "line": 7
+        }
+      ],
+      "message": "Contract `Запрет` violated: forbidden direction: `Низ` must not call `Верх` (call from `Второй` to `Первый`)."
+    }
+  ],
+  "components_report": {
+    "contract_violations": [
+      {
+        "contract": "Запрет",
+        "from": "Рабочий:CommonModule.Второй",
+        "to": "Рабочий:CommonModule.Первый",
+        "sites": [
+          {
+            "file": "Рабочий/src/CommonModules/Второй/Module.bsl",
+            "line": 3
+          },
+          {
+            "file": "Рабочий/src/CommonModules/Второй/Module.bsl",
+            "line": 7
+          }
+        ],
+        "from_group": "Низ",
+        "to_group": "Верх",
+        "entry_modules": []
+      }
+    ]
+  }
+}

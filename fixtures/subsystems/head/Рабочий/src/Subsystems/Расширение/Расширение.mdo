@@ -1,0 +1,1 @@
+<Subsystem uuid="Subsystem-Расширение"><name>Расширение</name><extension><content>Extended</content></extension><content>CommonModule.Расширение</content><includeInCommandInterface>true</includeInCommandInterface></Subsystem>

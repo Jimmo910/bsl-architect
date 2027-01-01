@@ -1,0 +1,44 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [
+
+  ],
+  "findings": [
+    {
+      "rule": "export-usage",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Сервис"
+    }
+  ],
+  "metrics": {
+    "Рабочий:CommonModule.Сервис": {
+      "exports": 5,
+      "caller_groups": [
+        {
+          "methods": [
+            "А",
+            "Б"
+          ],
+          "callers": [
+            "Рабочий:CommonModule.Первый"
+          ]
+        },
+        {
+          "methods": [
+            "В",
+            "Г"
+          ],
+          "callers": [
+            "Рабочий:CommonModule.Второй"
+          ]
+        }
+      ]
+    }
+  },
+  "mr_comment_contains": [
+    "part 1:",
+    "part 2:",
+    "2/5 (40.0%)"
+  ]
+}

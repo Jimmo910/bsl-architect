@@ -1,0 +1,13 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [
+
+  ],
+  "findings": [
+
+  ],
+  "mr_comment_contains": [
+    "No new dependencies from stable modules to less stable ones."
+  ]
+}

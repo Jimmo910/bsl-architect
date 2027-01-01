@@ -1,0 +1,59 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "subsystem-suggestion",
+      "level": "info"
+    }
+  ],
+  "components_report": {
+    "suggestions": [
+      {
+        "name": "Заплаты",
+        "objects": [
+          "Рабочий:CommonModule.П_ЗаплатыА",
+          "Рабочий:CommonModule.П_ЗаплатыБ",
+          "Рабочий:CommonModule.П_ЗаплатыВ"
+        ],
+        "basis": "name_stem",
+        "shared_callers": 2,
+        "internal_sites": 0,
+        "current": []
+      }
+    ],
+    "unplaced": [
+      {
+        "object": "Рабочий:CommonModule.П_ЗаплатыА",
+        "placement": "none",
+        "hint": {
+          "target": "Заплаты",
+          "kind": "suggested",
+          "sites": 0,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаплатыБ",
+        "placement": "none",
+        "hint": {
+          "target": "Заплаты",
+          "kind": "suggested",
+          "sites": 0,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаплатыВ",
+        "placement": "none",
+        "hint": {
+          "target": "Заплаты",
+          "kind": "suggested",
+          "sites": 0,
+          "basis": "group"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "subsystem-cohesion",
+      "level": "warn"
+    }
+  ],
+  "components_report": {
+    "components": [
+      {
+        "key": "Рабочий:Второй",
+        "objects": 1,
+        "modules": 1,
+        "lines": 3,
+        "ce": 1,
+        "ca": 0,
+        "instability": 1,
+        "groups": [
+          [
+            "Рабочий:CommonModule.Второй"
+          ]
+        ],
+        "group_users": [
+          []
+        ],
+        "mixed": false,
+        "share": 0.1429,
+        "dump": false
+      },
+      {
+        "key": "Рабочий:Первый",
+        "objects": 1,
+        "modules": 1,
+        "lines": 4,
+        "ce": 1,
+        "ca": 0,
+        "instability": 1,
+        "groups": [
+          [
+            "Рабочий:CommonModule.Первый"
+          ]
+        ],
+        "group_users": [
+          []
+        ],
+        "mixed": false,
+        "share": 0.1429,
+        "dump": false
+      },
+      {
+        "key": "Рабочий:Части",
+        "objects": 4,
+        "modules": 4,
+        "lines": 8,
+        "ce": 0,
+        "ca": 2,
+        "instability": 0,
+        "groups": [
+          [
+            "Рабочий:CommonModule.А",
+            "Рабочий:CommonModule.АКлиент"
+          ],
+          [
+            "Рабочий:CommonModule.Б",
+            "Рабочий:CommonModule.БКлиент"
+          ]
+        ],
+        "group_users": [
+          [
+            {
+              "component": "Рабочий:Первый",
+              "sites": 2
+            }
+          ],
+          [
+            {
+              "component": "Рабочий:Второй",
+              "sites": 1
+            }
+          ]
+        ],
+        "mixed": true,
+        "share": 0.5714,
+        "dump": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "Рабочий:Второй",
+        "to": "Рабочий:Части",
+        "sites": 1,
+        "module_pairs": [
+          [
+            "Рабочий:CommonModule.Второй",
+            "Рабочий:CommonModule.Б"
+          ]
+        ],
+        "interface_methods": 2,
+        "used_methods": 1,
+        "interface_modules": 2,
+        "used_modules": 1
+      },
+      {
+        "from": "Рабочий:Первый",
+        "to": "Рабочий:Части",
+        "sites": 2,
+        "module_pairs": [
+          [
+            "Рабочий:CommonModule.Первый",
+            "Рабочий:CommonModule.А"
+          ]
+        ],
+        "interface_methods": 2,
+        "used_methods": 1,
+        "interface_modules": 2,
+        "used_modules": 1
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "Used by: `Первый` (1 of 2 subsystem interface methods)",
+    "Used by: `Второй` (1 of 2).",
+    "Different subsystems use different parts. Consider separating them."
+  ]
+}

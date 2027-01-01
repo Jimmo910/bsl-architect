@@ -1,0 +1,56 @@
+[package]
+name = "bsla-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "bsl-architect"
+path = "src/main.rs"
+
+[dependencies]
+sysinfo.workspace = true
+bsla-history.workspace = true
+bsla-core.workspace = true
+clap.workspace = true
+tar.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+url.workspace = true
+percent-encoding.workspace = true
+
+# Use RootCerts::PlatformVerifier and TlsProvider::NativeTls for the agent. Schannel uses the Windows certificate
+# store and needs no C compiler.
+[target.'cfg(windows)'.dependencies]
+ureq = { workspace = true, features = ["native-tls-no-default"] }
+
+# Use RootCerts::PlatformVerifier and TlsProvider::Rustls for the agent. The ring provider uses the OS trust store
+# without bundled Mozilla roots.
+[target.'cfg(not(windows))'.dependencies]
+ureq = { workspace = true, features = ["rustls-no-provider", "_ring", "platform-verifier"] }
+
+[dependencies.bsla-bsl]
+path = "../bsla-bsl"
+[dependencies.bsla-model]
+path = "../bsla-model"
+[dependencies.bsla-lsp]
+path = "../bsla-lsp"
+[dependencies.bsla-graph]
+path = "../bsla-graph"
+[dependencies.bsla-diff]
+path = "../bsla-diff"
+[dependencies.bsla-rules]
+path = "../bsla-rules"
+[dependencies.bsla-report]
+path = "../bsla-report"
+
+[dev-dependencies]
+jsonschema.workspace = true

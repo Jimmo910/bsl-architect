@@ -1,0 +1,535 @@
+{
+  "command": "diff",
+  "run_mode": "warn",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "api-break",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Интерфейс",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 2
+        },
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 4
+        },
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 5
+        },
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 6
+        },
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 7
+        },
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 9
+        },
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 11
+        },
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 12
+        },
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 14
+        },
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 15
+        }
+      ],
+      "message": "Breaking public interface change in `Интерфейс`: removed 2 methods: `ПрежнееИмя`, `ПубличныйБезВызовов`; call sites in base: 0; stopped exporting 1 method: `СнятЭкспорт`; call sites in base: 0; moved 1 method, old qualified names are no longer available: `Перенос`; call sites in base: 1; incompatible signature for 11 methods: `Асинхронность`, `ДобавленЗнач`, `НеобязательныйВнутри` and 8 more; call sites in base: 10, in head: 10, in tests: 0. Customer extensions in other repositories may call them. See the architecture map for signatures of 12 declarations."
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Интерфейс",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 3
+        }
+      ],
+      "message": "Exported method `Интерфейс.НеобязательныйХвост`: signature changed (compatible); before: `Procedure(А) Export`, after: `Procedure(А, Б = 0) Export`. Call sites in base: 1 (tests: 0), in head: 1 (tests: 0)."
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Интерфейс",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 8
+        }
+      ],
+      "message": "Exported method `Интерфейс.ДобавленоУмолчание`: signature changed (compatible); before: `Procedure(А) Export`, after: `Procedure(А = 0) Export`. Call sites in base: 1 (tests: 0), in head: 1 (tests: 0)."
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Интерфейс",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 10
+        }
+      ],
+      "message": "Exported method `Интерфейс.ИзмененоУмолчание`: signature changed (compatible); before: `Procedure(А = 0) Export`, after: `Procedure(А = 1) Export`. Call sites in base: 1 (tests: 0), in head: 1 (tests: 0)."
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Интерфейс",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 13
+        }
+      ],
+      "message": "Exported method `Интерфейс.ПереименованПараметр`: signature changed (compatible); before: `Procedure(А) Export`, after: `Procedure(НовоеИмя) Export`. Call sites in base: 1 (tests: 0), in head: 1 (tests: 0)."
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Интерфейс",
+      "sites": [],
+      "message": "Exported method `Интерфейс.НовыйПубличный`: public interface expanded. Call sites in base: 0 (tests: 0), in head: 0 (tests: 0)."
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Интерфейс",
+      "sites": [],
+      "message": "Exported method `Интерфейс.ПолучилЭкспорт`: public interface expanded. Call sites in base: 0 (tests: 0), in head: 0 (tests: 0)."
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Интерфейс",
+      "sites": [],
+      "message": "Exported method `Интерфейс.НовоеИмя`: public interface expanded. Call sites in base: 0 (tests: 0), in head: 0 (tests: 0)."
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Интерфейс",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 16
+        }
+      ],
+      "message": "Exported method `Интерфейс.ТолькоТело`: only the body changed. Call sites in base: 1 (tests: 0), in head: 1 (tests: 0)."
+    },
+    {
+      "rule": "removed-call",
+      "level": "block",
+      "module": "Рабочий:CommonModule.Удаление",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 17
+        }
+      ],
+      "message": "This MR removes or renames `Удаление.Ушёл`, but these calls remain:"
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Удаление",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 17
+        }
+      ],
+      "message": "Exported method `Удаление.Ушёл`: removed. Call sites in base: 1 (tests: 0), in head: 1 (tests: 0)."
+    },
+    {
+      "rule": "removed-call",
+      "level": "block",
+      "module": "Рабочий:CommonModule.Доступность",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 18
+        }
+      ],
+      "message": "This MR stops exporting `Доступность.Закрыт`, but other modules still call it:"
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Доступность",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Клиент/Module.bsl",
+          "line": 18
+        }
+      ],
+      "message": "Exported method `Доступность.Закрыт`: no longer exported. Call sites in base: 1 (tests: 0), in head: 1 (tests: 0)."
+    },
+    {
+      "rule": "removed-call",
+      "level": "block",
+      "module": "Рабочий:CommonModule.ТолькоТесты",
+      "sites": [
+        {
+          "file": "yaxunit/src/CommonModules/ПроверкаИнтерфейса/Module.bsl",
+          "line": 2
+        }
+      ],
+      "message": "This MR stops exporting `ТолькоТесты.Закрываемый`, but other modules still call it:"
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.ТолькоТесты",
+      "sites": [
+        {
+          "file": "yaxunit/src/CommonModules/ПроверкаИнтерфейса/Module.bsl",
+          "line": 2
+        }
+      ],
+      "message": "Exported method `ТолькоТесты.Закрываемый`: no longer exported. Call sites in base: 1 (tests: 1), in head: 1 (tests: 1)."
+    },
+    {
+      "rule": "export-outside-api",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Интерфейс",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Интерфейс/Module.bsl",
+          "line": 84
+        }
+      ],
+      "message": "New exported method `Интерфейс.ПолучилЭкспорт` (line 84) falls outside the interface regions of a module with standard regions."
+    }
+  ],
+  "diff": {
+    "methods_renamed": [],
+    "methods_added": [
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "НовоеИмя",
+        "line": 70
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "НовыйПубличный",
+        "line": 66
+      }
+    ],
+    "exports_changed": [
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "НеобязательныйХвост",
+        "change": "signature_changed",
+        "compatibility": "compatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "param_added",
+            "name": "Б",
+            "index": 1,
+            "optional": true
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "ОбязательныйХвост",
+        "change": "signature_changed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "param_added",
+            "name": "Б",
+            "index": 1,
+            "optional": false
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "НеобязательныйВнутри",
+        "change": "signature_changed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "param_added",
+            "name": "Вставка",
+            "index": 1,
+            "optional": true
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "УдалёнПараметр",
+        "change": "signature_changed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "param_removed",
+            "name": "Б",
+            "index": 1
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "Порядок",
+        "change": "signature_changed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "params_reordered"
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "ДобавленоУмолчание",
+        "change": "signature_changed",
+        "compatibility": "compatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "default_added",
+            "name": "А"
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "СнятоУмолчание",
+        "change": "signature_changed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "default_removed",
+            "name": "А"
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "ИзмененоУмолчание",
+        "change": "signature_changed",
+        "compatibility": "compatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "default_changed",
+            "name": "А"
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "ДобавленЗнач",
+        "change": "signature_changed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "by_value_changed",
+            "name": "А"
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "СнятЗнач",
+        "change": "signature_changed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "by_value_changed",
+            "name": "А"
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "ПереименованПараметр",
+        "change": "signature_changed",
+        "compatibility": "compatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "param_renamed",
+            "from": "А",
+            "to": "НовоеИмя",
+            "index": 0
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "ПроцедураВФункцию",
+        "change": "signature_changed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "kind_changed"
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "ФункцияВПроцедуру",
+        "change": "signature_changed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "kind_changed"
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "ТолькоТело",
+        "change": "body_changed",
+        "compatibility": "body_only",
+        "public": true,
+        "details": []
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "СнятЭкспорт",
+        "change": "export_removed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": []
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "ПубличныйБезВызовов",
+        "change": "removed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": []
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "Перенос",
+        "change": "moved",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": []
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "НовыйПубличный",
+        "change": "added",
+        "compatibility": "compatible",
+        "public": true,
+        "details": []
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "ПоМаске",
+        "change": "signature_changed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "param_added",
+            "name": "Б",
+            "index": 1,
+            "optional": false
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "ПолучилЭкспорт",
+        "change": "added",
+        "compatibility": "compatible",
+        "public": true,
+        "details": []
+      },
+      {
+        "module": "Рабочий:CommonModule.Удаление",
+        "method": "Ушёл",
+        "change": "removed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": []
+      },
+      {
+        "module": "Рабочий:CommonModule.Доступность",
+        "method": "Закрыт",
+        "change": "export_removed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": []
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "Асинхронность",
+        "change": "signature_changed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": [
+          {
+            "kind": "async_changed"
+          }
+        ]
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "ПрежнееИмя",
+        "change": "removed",
+        "compatibility": "incompatible",
+        "public": true,
+        "details": []
+      },
+      {
+        "module": "Рабочий:CommonModule.Интерфейс",
+        "method": "НовоеИмя",
+        "change": "added",
+        "compatibility": "compatible",
+        "public": true,
+        "details": []
+      },
+      {
+        "module": "Рабочий:CommonModule.ТолькоТесты",
+        "method": "Закрываемый",
+        "change": "export_removed",
+        "compatibility": "incompatible",
+        "public": false,
+        "details": []
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "Breaking public interface change",
+    "Customer extensions in other repositories",
+    "4 exported methods (compatible signature change)",
+    "in head: 4 (tests: 0)",
+    "tests `ПроверкаИнтерфейса`"
+  ]
+}

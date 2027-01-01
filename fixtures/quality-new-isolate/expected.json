@@ -1,0 +1,46 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "subsystem-cohesion",
+      "level": "warn",
+      "message": "Subsystem `Цельная`: subsystem gained unrelated parts. Added: `Чужой`. Parts: 3 objects (`А`, `АКлиент`, `АСервер`, common stem `А`); 1 object (`Чужой`). Action: move the related part to a separate subsystem or remove the unrelated object."
+    }
+  ],
+  "components_report": {
+    "components": [
+      {
+        "key": "Рабочий:Цельная",
+        "objects": 4,
+        "modules": 4,
+        "lines": 8,
+        "ce": 0,
+        "ca": 0,
+        "instability": null,
+        "groups": [
+          [
+            "Рабочий:CommonModule.А",
+            "Рабочий:CommonModule.АКлиент",
+            "Рабочий:CommonModule.АСервер"
+          ],
+          [
+            "Рабочий:CommonModule.Чужой"
+          ]
+        ],
+        "mixed": false,
+        "share": 0.8,
+        "dump": false,
+        "group_users": [
+          [],
+          []
+        ]
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "Added: `Чужой`.",
+    "Action: move the related part to a separate subsystem or remove the unrelated object."
+  ]
+}

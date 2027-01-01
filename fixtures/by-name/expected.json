@@ -1,0 +1,115 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [
+    {
+      "kind": "by_name",
+      "form": "name_argument",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Фоновая",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "internal",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Вызовы",
+      "to_method": "Запустить",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "internal",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Вызовы",
+      "to_method": "Запустить",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 4
+    },
+    {
+      "kind": "by_name",
+      "form": "notify_description",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Оповестить",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 5
+    },
+    {
+      "kind": "by_name",
+      "form": "notify_description",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Вызовы",
+      "to_method": "ЛокальноеОповещение",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 6
+    },
+    {
+      "kind": "by_name",
+      "form": "name_property",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Фоновая",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 9
+    },
+    {
+      "kind": "by_name",
+      "form": "name_literal",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Вызовы",
+      "to_method": "ЛокальноеОповещение",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 11
+    },
+    {
+      "kind": "by_name",
+      "form": "name_property",
+      "from": "Рабочий:CommonModule.ТолькоПоИмени",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Фоновая",
+      "file": "Рабочий/src/CommonModules/ТолькоПоИмени/Module.bsl",
+      "line": 3
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Вызовы": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_sites": 0
+    },
+    "Рабочий:CommonModule.Сервис": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 2
+    },
+    "Рабочий:CommonModule.ТолькоПоИмени": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_by_name": 1
+    }
+  },
+  "cycles": [],
+  "unused_exports": [],
+  "findings": [],
+  "unparsed": []
+}

@@ -1,0 +1,291 @@
+{
+  "command": "diff",
+  "run_mode": "warn",
+  "exit_code": 74,
+  "unparsed": [],
+  "edges": [],
+  "external_edges": [],
+  "findings": [
+    {
+      "rule": "hook-replace",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Перехват",
+      "message": "Interceptor `Перехват.ПересталПродолжать` (line 7) fully replaces standard method `Перехват.Типовой`: `&Around` without ProceedWithCall.",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Перехват/Module.bsl",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "rule": "hook-modifying",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Перехват",
+      "message": "New modifying interceptor `Перехват.ДругаяЦель` (line 12): `&Around` for standard method `Перехват.Новый`.",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Перехват/Module.bsl",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "rule": "hook-replace",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Перехват",
+      "message": "Interceptor `Перехват.ПослеВоВместо` (line 17) fully replaces standard method `Перехват.Типовой`: `&Around` without ProceedWithCall.",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Перехват/Module.bsl",
+          "line": 17
+        }
+      ]
+    },
+    {
+      "rule": "hook-replace",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Перехват",
+      "message": "Interceptor `Перехват.СменаЦелиПодмены` (line 22) fully replaces standard method `Перехват.Новый`: `&Around` without ProceedWithCall.",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Перехват/Module.bsl",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "rule": "hook-replace",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Перехват",
+      "message": "Interceptor `Перехват.НоваяПодмена` (line 27) fully replaces standard method `Перехват.Типовой`: `&Around` without ProceedWithCall.",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Перехват/Module.bsl",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "rule": "hook-modifying",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Перехват",
+      "message": "New modifying interceptor `Перехват.НоваяОбёртка` (line 33): `&Around` for standard method `Перехват.Типовой`.",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Перехват/Module.bsl",
+          "line": 33
+        }
+      ]
+    },
+    {
+      "rule": "hook-modifying",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Перехват",
+      "message": "New modifying interceptor `Перехват.Контроль` (line 38): `&ChangeAndValidate` for standard method `Перехват.Типовой`.",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Перехват/Module.bsl",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "rule": "hook-modifying",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Перехват",
+      "message": "New modifying interceptor `Перехват.EnglishWrapper` (line 53): `&Around` for standard method `Перехват.Original`.",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Перехват/Module.bsl",
+          "line": 53
+        }
+      ]
+    },
+    {
+      "rule": "hook-replace",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Перехват",
+      "message": "Interceptor `Перехват.EnglishReplace` (line 58) fully replaces standard method `Перехват.Original`: `&Around` without ProceedWithCall.",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Перехват/Module.bsl",
+          "line": 58
+        }
+      ]
+    },
+    {
+      "rule": "hook-modifying",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Перехват",
+      "message": "New modifying interceptor `Перехват.EnglishChange` (line 64): `&ChangeAndValidate` for standard method `Перехват.Original`.",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Перехват/Module.bsl",
+          "line": 64
+        }
+      ]
+    }
+  ],
+  "diff": {
+    "methods_renamed": [],
+    "hooks_changed": [
+      {
+        "module": "Рабочий:CommonModule.Перехват",
+        "method": "ПересталПродолжать",
+        "base": {
+          "kind": "around",
+          "target": "Типовой",
+          "proceeds": true
+        },
+        "head": {
+          "kind": "around",
+          "target": "Типовой",
+          "proceeds": false
+        }
+      },
+      {
+        "module": "Рабочий:CommonModule.Перехват",
+        "method": "ДругаяЦель",
+        "base": {
+          "kind": "around",
+          "target": "Старый",
+          "proceeds": true
+        },
+        "head": {
+          "kind": "around",
+          "target": "Новый",
+          "proceeds": true
+        }
+      },
+      {
+        "module": "Рабочий:CommonModule.Перехват",
+        "method": "ПослеВоВместо",
+        "base": {
+          "kind": "after",
+          "target": "Типовой",
+          "proceeds": false
+        },
+        "head": {
+          "kind": "around",
+          "target": "Типовой",
+          "proceeds": false
+        }
+      },
+      {
+        "module": "Рабочий:CommonModule.Перехват",
+        "method": "СменаЦелиПодмены",
+        "base": {
+          "kind": "around",
+          "target": "Старый",
+          "proceeds": false
+        },
+        "head": {
+          "kind": "around",
+          "target": "Новый",
+          "proceeds": false
+        }
+      },
+      {
+        "module": "Рабочий:CommonModule.Перехват",
+        "method": "НоваяПодмена",
+        "base": null,
+        "head": {
+          "kind": "around",
+          "target": "Типовой",
+          "proceeds": false
+        }
+      },
+      {
+        "module": "Рабочий:CommonModule.Перехват",
+        "method": "НоваяОбёртка",
+        "base": null,
+        "head": {
+          "kind": "around",
+          "target": "Типовой",
+          "proceeds": true
+        }
+      },
+      {
+        "module": "Рабочий:CommonModule.Перехват",
+        "method": "Контроль",
+        "base": null,
+        "head": {
+          "kind": "change_and_validate",
+          "target": "Типовой",
+          "proceeds": false
+        }
+      },
+      {
+        "module": "Рабочий:CommonModule.Перехват",
+        "method": "До",
+        "base": null,
+        "head": {
+          "kind": "before",
+          "target": "Типовой",
+          "proceeds": false
+        }
+      },
+      {
+        "module": "Рабочий:CommonModule.Перехват",
+        "method": "После",
+        "base": null,
+        "head": {
+          "kind": "after",
+          "target": "Типовой",
+          "proceeds": false
+        }
+      },
+      {
+        "module": "Рабочий:CommonModule.Перехват",
+        "method": "EnglishWrapper",
+        "base": null,
+        "head": {
+          "kind": "around",
+          "target": "Original",
+          "proceeds": true
+        }
+      },
+      {
+        "module": "Рабочий:CommonModule.Перехват",
+        "method": "EnglishReplace",
+        "base": null,
+        "head": {
+          "kind": "around",
+          "target": "Original",
+          "proceeds": false
+        }
+      },
+      {
+        "module": "Рабочий:CommonModule.Перехват",
+        "method": "EnglishChange",
+        "base": null,
+        "head": {
+          "kind": "change_and_validate",
+          "target": "Original",
+          "proceeds": false
+        }
+      }
+    ]
+  },
+  "methods": {
+    "Рабочий:CommonModule.Перехват": {
+      "НоваяПодмена": {
+        "calls_proceed": false
+      },
+      "НоваяОбёртка": {
+        "calls_proceed": true
+      },
+      "EnglishWrapper": {
+        "calls_proceed": true
+      },
+      "EnglishReplace": {
+        "calls_proceed": false
+      }
+    }
+  },
+  "mr_comment_contains": [
+    "fully replaces standard method",
+    "New modifying interceptor"
+  ]
+}

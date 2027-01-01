@@ -1,0 +1,44 @@
+{
+  "command": "diff",
+  "run_mode": "warn",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "ce",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Зона",
+      "base_value": 3,
+      "value": 4,
+      "cause": null,
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Зона/Module.bsl",
+          "line": 5
+        }
+      ]
+    }
+  ],
+  "base_metrics": {
+    "Рабочий:CommonModule.Зона": {
+      "ce": 3
+    },
+    "Рабочий:CommonModule.НижеЗоны": {
+      "ce": 2
+    },
+    "Рабочий:CommonModule.Мелкий": {
+      "ce": 1
+    }
+  },
+  "metrics": {
+    "Рабочий:CommonModule.Зона": {
+      "ce": 4
+    },
+    "Рабочий:CommonModule.НижеЗоны": {
+      "ce": 3
+    },
+    "Рабочий:CommonModule.Мелкий": {
+      "ce": 2
+    }
+  }
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Architecture map</title>
+<style>{{STYLE}}</style>
+</head>
+<body>
+<main class="page" id="app"><p id="loading">Opening map…</p></main>
+<noscript>Enable JavaScript to view the map. This file contains all the data.</noscript>
+<div id="tip" role="tooltip" hidden></div>
+<template id="guide-content"><section class="fig" id="guide">{{GUIDE}}</section></template>
+<script type="application/json" id="report">{{REPORT}}</script>
+<script type="application/json" id="name-fold">{{FOLD}}</script>
+<script>{{DATA_SCRIPT}}
+{{SECTIONS_SCRIPT}}
+{{SCRIPT}}</script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+{
+  "command": "analyze",
+  "exit_code": 0,
+  "unparsed": [],
+  "metrics": {
+    "Рабочий:CommonModule.Обработчики": {
+      "depth": 2,
+      "depth_next": "Рабочий:CommonModule.ПередачаВызовСервера",
+      "server_calls": [
+        {
+          "method": "Обработать",
+          "line": 3,
+          "sites": 0,
+          "in_loop": 0
+        },
+        {
+          "method": "Обработать",
+          "line": 7,
+          "sites": 11,
+          "in_loop": 0
+        }
+      ],
+      "envy": [
+        {
+          "method": "Обработать",
+          "line": 7,
+          "target": "Рабочий:CommonModule.ПередачаВызовСервера",
+          "sites": 11,
+          "internal_sites": 0
+        }
+      ]
+    },
+    "Рабочий:CommonModule.ПередачаВызовСервера": {
+      "depth": 1,
+      "depth_next": "Рабочий:CommonModule.Данные",
+      "pass_through": 1
+    },
+    "Рабочий:CommonModule.Данные": {
+      "depth": 0,
+      "depth_next": null
+    },
+    "Рабочий:CommonModule.EnglishCaller": {
+      "depth": 0,
+      "server_calls": [
+        {
+          "method": "ClientStep",
+          "line": 11,
+          "sites": 0,
+          "in_loop": 0
+        },
+        {
+          "method": "Run",
+          "line": 2,
+          "sites": 1,
+          "in_loop": 0
+        },
+        {
+          "method": "ЦиклСОбращением",
+          "line": 14,
+          "sites": 2,
+          "in_loop": 1
+        }
+      ]
+    },
+    "Рабочий:CommonModule.Кандидат": {
+      "envy": [
+        {
+          "method": "Обработать",
+          "line": 1,
+          "target": "Рабочий:CommonModule.Данные",
+          "sites": 6,
+          "internal_sites": 1
+        }
+      ]
+    },
+    "Рабочий:CommonModule.ПараКлиент": {
+      "envy": []
+    },
+    "Рабочий:CommonModule.ПараВызовСервера": {
+      "pass_through": 1
+    }
+  },
+  "findings": []
+}

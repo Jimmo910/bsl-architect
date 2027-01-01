@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="50b05bab-6f29-4069-241f-1c29ccd09a91">
+  <name>Серверный</name>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

@@ -1,0 +1,86 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [],
+  "external_edges": [],
+  "unresolved": [
+    {
+      "kind": "common_module_accessor",
+      "module": "Рабочий:CommonModule.Вызовы",
+      "method": "Запуск",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 2,
+      "accessor": "ОбщегоНазначения.ОбщийМодуль",
+      "literal_module": "Сервис"
+    },
+    {
+      "kind": "common_module_accessor",
+      "module": "Рабочий:CommonModule.Вызовы",
+      "method": "Запуск",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 3,
+      "accessor": "ОбщегоНазначения.ОбщийМодуль",
+      "literal_module": "Сервис"
+    },
+    {
+      "kind": "common_module_accessor",
+      "module": "Рабочий:CommonModule.Вызовы",
+      "method": "Запуск",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 6,
+      "accessor": "ОбщегоНазначения.ОбщийМодуль",
+      "literal_module": null
+    },
+    {
+      "kind": "eval",
+      "module": "Рабочий:CommonModule.Вызовы",
+      "method": "Запуск",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 7,
+      "accessor": null,
+      "literal_module": null
+    },
+    {
+      "kind": "execute",
+      "module": "Рабочий:CommonModule.Вызовы",
+      "method": "Запуск",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 8,
+      "accessor": null,
+      "literal_module": null
+    }
+  ],
+  "metrics": {
+    "Рабочий:CommonModule.Вызовы": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_external": 0,
+      "ce_sites": 0
+    },
+    "Рабочий:CommonModule.Сервис": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1
+    }
+  },
+  "cycles": [],
+  "unused_exports": [
+    {
+      "module": "Рабочий:CommonModule.Сервис",
+      "method": "Обработать",
+      "state": "no_calls"
+    }
+  ],
+  "findings": [
+    {
+      "rule": "unused-export",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Сервис"
+    }
+  ],
+  "unparsed": []
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d735f36c-882b-4d6b-a8c9-77e80f250001">
+  <name>Приоритет</name>
+  <server>true</server>
+</mdclass:CommonModule>

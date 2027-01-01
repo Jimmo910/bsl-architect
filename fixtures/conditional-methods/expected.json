@@ -1,0 +1,109 @@
+{
+  "command": "analyze",
+  "exit_code": 0,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "source": "both",
+      "from": "Рабочий:CommonModule.Расчёты",
+      "from_method": "Итог",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Сервер",
+      "file": "Рабочий/src/CommonModules/Расчёты/Module.bsl",
+      "line": 3
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "source": "both",
+      "from": "Рабочий:CommonModule.Расчёты",
+      "from_method": "Итог",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Клиент",
+      "file": "Рабочий/src/CommonModules/Расчёты/Module.bsl",
+      "line": 7
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "source": "both",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Расчёты",
+      "to_method": "Итог",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "source": "both",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Расчёты",
+      "to_method": "Итог",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 3
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "unparsed": [],
+  "findings": [],
+  "cycles": [],
+  "unused_exports": [],
+  "metrics": {
+    "Рабочий:CommonModule.Расчёты": {
+      "methods": 2,
+      "exports": 1,
+      "ca_files": 1,
+      "ca_sites": 2,
+      "ce": 1,
+      "ce_sites": 2,
+      "lcom4": 2,
+      "lcom4_groups": [
+        [
+          "Итог"
+        ],
+        [
+          "Итог"
+        ]
+      ]
+    },
+    "Рабочий:CommonModule.Вызовы": {
+      "methods": 1,
+      "exports": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "ce": 1,
+      "ce_sites": 2,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.Сервис": {
+      "methods": 2,
+      "exports": 2,
+      "ca_files": 1,
+      "ca_sites": 2,
+      "ce": 0,
+      "ce_sites": 0,
+      "lcom4": 2
+    }
+  },
+  "method_declarations": {
+    "Рабочий:CommonModule.Расчёты": [
+      {
+        "name": "Итог",
+        "export": true,
+        "line_start": 2,
+        "line_end": 4
+      },
+      {
+        "name": "Итог",
+        "export": true,
+        "line_start": 6,
+        "line_end": 8
+      }
+    ]
+  }
+}

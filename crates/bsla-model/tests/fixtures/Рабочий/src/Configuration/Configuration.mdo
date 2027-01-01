@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<md:Configuration xmlns:md="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" uuid="config">
+  <name>Расширение</name>
+  <extension xsi:type="ConfigurationExtension"><name>НеИмя</name></extension>
+  <namePrefix>Доп_</namePrefix>
+  <commonModules>CommonModule.Свой</commonModules>
+  <commonModules>CommonModule.Заимствованный</commonModules>
+  <commonModules>CommonModule.Глобальный</commonModules>
+  <commonModules>CommonModule.Битый</commonModules>
+  <documents>Document.Заказ</documents>
+  <dataProcessors>DataProcessor.Обработка</dataProcessors>
+  <eventSubscriptions>EventSubscription.ПриЗаписи</eventSubscriptions>
+  <scheduledJobs>ScheduledJob.Обновление</scheduledJobs>
+</md:Configuration>

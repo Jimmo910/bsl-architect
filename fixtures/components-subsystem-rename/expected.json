@@ -1,0 +1,17 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "diff": {
+    "subsystems_renamed": [
+      {
+        "from": "Рабочий:А",
+        "to": "Рабочий:НовоеИмя"
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "No new mutual subsystem dependencies."
+  ]
+}

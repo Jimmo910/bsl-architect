@@ -1,0 +1,1 @@
+<Subsystem uuid="Subsystem-Корень"><name>Корень</name><content>CommonModule.Контейнер</content><content>CommonModule.Смешанный</content><content>Document.Заказ</content><subsystems>Первая</subsystems><subsystems>Subsystem.Вторая</subsystems><includeInCommandInterface>true</includeInCommandInterface></Subsystem>

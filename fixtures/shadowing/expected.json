@@ -1,0 +1,43 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Локальные",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Локальные/Module.bsl",
+      "line": 28
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Локальные": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 6
+    },
+    "Рабочий:CommonModule.Модульная": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.Сервис": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    }
+  },
+  "cycles": [],
+  "unused_exports": [],
+  "findings": [],
+  "unparsed": []
+}

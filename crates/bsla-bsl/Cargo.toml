@@ -1,0 +1,21 @@
+[package]
+name = "bsla-bsl"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bsla-core.workspace = true
+sha2.workspace = true
+rayon.workspace = true
+unicode-normalization.workspace = true
+
+[dev-dependencies]
+bsla-model = { path = "../bsla-model" }
+tempfile.workspace = true

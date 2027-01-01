@@ -1,0 +1,37 @@
+{
+  "command": "analyze",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "metrics": {
+    "Рабочий:DataProcessor.Экран/Form.Форма": {
+      "depth": 2,
+      "depth_next": "Рабочий:CommonModule.ВходВызовСервера",
+      "envy": [],
+      "server_calls": [
+        {
+          "method": "Клиентский",
+          "line": 17,
+          "sites": 0,
+          "in_loop": 0
+        },
+        {
+          "method": "Открыть",
+          "line": 2,
+          "sites": 4,
+          "in_loop": 0
+        },
+        {
+          "method": "Повторить",
+          "line": 20,
+          "sites": 2,
+          "in_loop": 1
+        }
+      ]
+    },
+    "Рабочий:CommonModule.ВходВызовСервера": {
+      "depth": 1,
+      "pass_through": 1
+    }
+  }
+}

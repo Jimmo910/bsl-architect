@@ -1,0 +1,42 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "architecture",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Первый",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Первый/Module.bsl",
+          "line": 3
+        }
+      ],
+      "message": "Contract `Вход` violated: interface only: `Первый` calls `Служебный` directly, bypassing the entry point of group `Низ`. Allowed entry modules: `Второй`."
+    }
+  ],
+  "mr_comment_contains": [
+    "Contract"
+  ],
+  "components_report": {
+    "contract_violations": [
+      {
+        "contract": "Вход",
+        "from": "Рабочий:CommonModule.Первый",
+        "to": "Рабочий:CommonModule.Служебный",
+        "sites": [
+          {
+            "file": "Рабочий/src/CommonModules/Первый/Module.bsl",
+            "line": 3
+          }
+        ],
+        "from_group": null,
+        "to_group": "Низ",
+        "entry_modules": [
+          "Рабочий:CommonModule.Второй"
+        ]
+      }
+    ]
+  }
+}

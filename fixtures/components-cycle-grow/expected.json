@@ -1,0 +1,37 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "new-cycle",
+      "level": "warn"
+    },
+    {
+      "rule": "subsystem-cycle",
+      "level": "warn"
+    }
+  ],
+  "components_report": {
+    "cycles": [
+      [
+        "Рабочий:А",
+        "Рабочий:Б",
+        "Рабочий:В",
+        "Рабочий:Г"
+      ]
+    ]
+  },
+  "diff": {
+    "cycles_added": [
+      {
+        "modules": [
+          "Рабочий:CommonModule.Второй",
+          "Рабочий:CommonModule.Первый",
+          "Рабочий:CommonModule.Третий",
+          "Рабочий:CommonModule.Четвёртый"
+        ]
+      }
+    ]
+  }
+}

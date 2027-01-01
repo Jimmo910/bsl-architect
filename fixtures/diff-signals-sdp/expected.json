@@ -1,0 +1,29 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [
+
+  ],
+  "findings": [
+    {
+      "rule": "sdp",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Устойчивый"
+    }
+  ],
+  "metrics": {
+    "Рабочий:CommonModule.Устойчивый": {
+      "ce": 1,
+      "ca_files": 3,
+      "instability": 0.25
+    },
+    "Рабочий:CommonModule.Изменчивый": {
+      "ce": 1,
+      "ca_files": 1,
+      "instability": 0.5
+    }
+  },
+  "mr_comment_contains": [
+    "Instability: 0.25 and 0.50"
+  ]
+}

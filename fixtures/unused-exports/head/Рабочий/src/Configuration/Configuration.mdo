@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="bbae07ba-1d3e-4894-8c22-cbd8250d5f68">
+  <name>МиниРасширение</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension"/>
+  <namePrefix>Ф_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>AddOn</configurationExtensionPurpose>
+  <scriptVariant>Russian</scriptVariant>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <commonCommands>CommonCommand.Команда</commonCommands>
+  <commonModules>CommonModule.Вызовы</commonModules>
+  <commonModules>CommonModule.Заимствованный</commonModules>
+  <commonModules>CommonModule.Сервис</commonModules>
+  <commonModules>CommonModule.ТестовыйСервис</commonModules>
+  <dataProcessors>DataProcessor.Объект</dataProcessors>
+</mdclass:Configuration>

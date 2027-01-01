@@ -1,0 +1,154 @@
+{
+  "command": "diff",
+  "run_mode": "warn",
+  "exit_code": 74,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Рост",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.НовоеИмя",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Рост/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Рост",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.ЦельБ",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Рост/Module.bsl",
+      "line": 3
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Стабильный",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.ЦельА",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Стабильный/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Стабильный",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.ЦельБ",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Стабильный/Module.bsl",
+      "line": 3
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Стабильный",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.ЦельВ",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Стабильный/Module.bsl",
+      "line": 4
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Рост": {
+      "ce": 2,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_sites": 2
+    },
+    "Рабочий:CommonModule.Стабильный": {
+      "ce": 3,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_sites": 3
+    },
+    "Рабочий:CommonModule.НовоеИмя": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.ЦельА": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.ЦельБ": {
+      "ce": 0,
+      "ca_files": 2,
+      "ca_sites": 2,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.ЦельВ": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    }
+  },
+  "cycles": [],
+  "unused_exports": [],
+  "findings": [
+    {
+      "rule": "ce",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Рост"
+    }
+  ],
+  "unparsed": [],
+  "base_metrics": {
+    "Рабочий:CommonModule.Рост": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_sites": 1
+    },
+    "Рабочий:CommonModule.Стабильный": {
+      "ce": 3,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_sites": 3
+    }
+  },
+  "diff": {
+    "methods_renamed": [],
+    "modules_added": [],
+    "modules_removed": [],
+    "modules_renamed": [
+      {
+        "from": "Рабочий:CommonModule.СтароеИмя",
+        "to": "Рабочий:CommonModule.НовоеИмя",
+        "uuid": "971877df-1dee-40fc-86ef-1d0a33cfdee0"
+      }
+    ],
+    "modules_split": [],
+    "methods_moved": [],
+    "removed_calls": [],
+    "sites_added": [
+      {
+        "kind": "call",
+        "form": "common_module",
+        "from": "Рабочий:CommonModule.Рост",
+        "from_method": "Запуск",
+        "to": "Рабочий:CommonModule.ЦельБ",
+        "to_method": "Обработать",
+        "file": "Рабочий/src/CommonModules/Рост/Module.bsl",
+        "line": 3
+      }
+    ],
+    "sites_removed": [],
+    "unresolved_added": []
+  }
+}

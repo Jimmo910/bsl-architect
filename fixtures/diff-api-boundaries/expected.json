@@ -1,0 +1,125 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "api-visibility",
+      "module": "Рабочий:CommonModule.Скрытый",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Чужой/Module.bsl",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "rule": "api-visibility",
+      "module": "Рабочий:CommonModule.СкрытыйКонтейнер",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Контейнер/Module.bsl",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "rule": "api-visibility",
+      "module": "Рабочий:CommonModule.СкрытыйВнеПодсистем",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/ВнеПодсистем/Module.bsl",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "rule": "api-visibility",
+      "module": "Рабочий:CommonModule.EnglishApi",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Чужой/Module.bsl",
+          "line": 5
+        }
+      ]
+    },
+    {
+      "rule": "overridable-call",
+      "module": "Рабочий:CommonModule.ОбменПереопределяемый",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Чужой/Module.bsl",
+          "line": 4
+        },
+        {
+          "file": "Тесты/src/CommonModules/Проверки/Module.bsl",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "rule": "overridable-dependency",
+      "module": "Рабочий:CommonModule.ОбменПереопределяемый",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/ОбменПереопределяемый/Module.bsl",
+          "line": 3
+        }
+      ]
+    },
+    {
+      "rule": "overridable-shape",
+      "module": "Рабочий:CommonModule.ОбменПереопределяемый",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/ОбменПереопределяемый/Module.bsl",
+          "line": 5
+        }
+      ]
+    },
+    {
+      "rule": "overridable-shape",
+      "module": "Рабочий:CommonModule.ОбменПереопределяемый",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/ОбменПереопределяемый/Module.bsl",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "rule": "external-internal-api",
+      "module": "Рабочий:CommonModule.Внешние",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Внешние/Module.bsl",
+          "line": 3
+        },
+        {
+          "file": "Тесты/src/CommonModules/Проверки/Module.bsl",
+          "line": 3
+        }
+      ]
+    },
+    {
+      "rule": "export-outside-api",
+      "module": "Рабочий:CommonModule.ТолькоСлужебный",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/ТолькоСлужебный/Module.bsl",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "rule": "external-internal-api",
+      "module": "Рабочий:CommonModule.Внешние",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Внешние/Module.bsl",
+          "line": 8
+        }
+      ]
+    }
+  ]
+}

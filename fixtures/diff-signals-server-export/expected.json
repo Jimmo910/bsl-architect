@@ -1,0 +1,26 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "server-api",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Серверный",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Серверный/Module.bsl",
+          "line": 1
+        }
+      ]
+    }
+  ],
+  "diff": {
+    "methods_renamed": [],
+    "methods_added": []
+  },
+  "mr_comment_contains": [
+    "<details><summary>For information: 1</summary>",
+    "New exported method `Серверный.Открыть` is available to clients via a server call. Check permissions and parameters on the server."
+  ]
+}

@@ -1,0 +1,20 @@
+[package]
+name = "bsla-model"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bsla-core.workspace = true
+quick-xml.workspace = true
+walkdir.workspace = true
+rayon.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

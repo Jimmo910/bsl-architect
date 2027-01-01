@@ -1,0 +1,131 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "yaxunit:CommonModule.Проверки",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.ТестовыйСервис",
+      "to_method": "ТолькоТесты",
+      "file": "yaxunit/src/CommonModules/Проверки/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Использован",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "internal",
+      "from": "Рабочий:CommonModule.Сервис",
+      "from_method": "Внутри",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "ТолькоВнутри",
+      "file": "Рабочий/src/CommonModules/Сервис/Module.bsl",
+      "line": 18
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Сервис": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 4,
+      "ca_test_files": 0,
+      "ca_test_sites": 0,
+      "exports": 4
+    },
+    "Рабочий:CommonModule.Вызовы": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1
+    },
+    "yaxunit:CommonModule.Проверки": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.Заимствованный": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "exports": 1
+    },
+    "Рабочий:DataProcessor.Объект/ObjectModule": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1
+    },
+    "Рабочий:CommonCommand.Команда": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.ТестовыйСервис": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ca_test_files": 1,
+      "ca_test_sites": 1,
+      "exports": 1
+    }
+  },
+  "cycles": [],
+  "unused_exports": [
+    {
+      "module": "Рабочий:CommonModule.Заимствованный",
+      "method": "НовыйЭкспорт",
+      "state": "no_calls"
+    },
+    {
+      "module": "Рабочий:CommonModule.Сервис",
+      "method": "НетВызовов",
+      "state": "no_calls"
+    },
+    {
+      "module": "Рабочий:CommonModule.Сервис",
+      "method": "ТолькоВнутри",
+      "state": "internal_only"
+    },
+    {
+      "module": "Рабочий:CommonModule.ТестовыйСервис",
+      "method": "ТолькоТесты",
+      "state": "tests_only"
+    }
+  ],
+  "findings": [
+    {
+      "rule": "unused-export",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Заимствованный"
+    },
+    {
+      "rule": "unused-export",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Сервис"
+    },
+    {
+      "rule": "unused-export",
+      "level": "info",
+      "module": "Рабочий:CommonModule.ТестовыйСервис"
+    }
+  ],
+  "unparsed": []
+}

@@ -1,0 +1,1 @@
+<Document uuid="document"><name>Заказ</name><attributes uuid="attribute"><name>Сумма</name></attributes><tabularSections uuid="table"><name>Товары</name><attributes uuid="row"><name>Количество</name></attributes></tabularSections><forms uuid="form"><name>Основная</name><objectBelonging>Adopted</objectBelonging><extension><form>Extended</form></extension></forms></Document>

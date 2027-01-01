@@ -1,0 +1,27 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "api-visibility",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Обмен",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Печать/Module.bsl",
+          "line": 2
+        }
+      ],
+      "message": "Internal method `Обмен.Внутренний` is in region `СлужебныеПроцедурыИФункции`. An existing call from another module became a violation in this MR. A caller or callee moved, a module was renamed, or a method region or subsystem membership changed."
+    }
+  ],
+  "diff": {
+    "sites_added": [],
+    "sites_removed": []
+  },
+  "mr_comment_contains": [
+    "Internal method `Обмен.Внутренний` is in region `СлужебныеПроцедурыИФункции`",
+    "An existing call from another module became a violation in this MR"
+  ]
+}

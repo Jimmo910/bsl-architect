@@ -1,0 +1,37 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Скрытый"
+    }
+  ],
+  "diff": {
+    "methods_renamed": [
+      {
+        "base_module": "Рабочий:CommonModule.Скрытый",
+        "base_method": "РассчитатьСумму",
+        "base_line": 2,
+        "module": "Рабочий:CommonModule.Скрытый",
+        "method": "РассчитатьСуммы",
+        "line": 2
+      }
+    ],
+    "methods_added": [],
+    "methods_changed": [
+      {
+        "base_module": "Рабочий:CommonModule.Клиент",
+        "base_method": "Запуск",
+        "base_line": 1,
+        "module": "Рабочий:CommonModule.Клиент",
+        "method": "Запуск",
+        "line": 1
+      }
+    ],
+    "sites_added": [],
+    "sites_removed": []
+  }
+}

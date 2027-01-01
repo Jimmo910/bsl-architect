@@ -1,0 +1,91 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 74,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.А",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.Б",
+      "to_method": "Запуск",
+      "file": "Рабочий/src/CommonModules/А/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Б",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.В",
+      "to_method": "Запуск",
+      "file": "Рабочий/src/CommonModules/Б/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.В",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.А",
+      "to_method": "Запуск",
+      "file": "Рабочий/src/CommonModules/В/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.ВнеЦикла",
+      "from_method": "Запуск",
+      "to": "Рабочий:CommonModule.А",
+      "to_method": "Запуск",
+      "file": "Рабочий/src/CommonModules/ВнеЦикла/Module.bsl",
+      "line": 2
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.А": {
+      "ce": 1,
+      "ca_files": 2,
+      "ca_sites": 2,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.Б": {
+      "ce": 1,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.В": {
+      "ce": 1,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.ВнеЦикла": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1
+    }
+  },
+  "cycles": [
+    [
+      "Рабочий:CommonModule.А",
+      "Рабочий:CommonModule.Б",
+      "Рабочий:CommonModule.В"
+    ]
+  ],
+  "unused_exports": [],
+  "findings": [
+    {
+      "rule": "new-cycle",
+      "level": "warn",
+      "module": null
+    }
+  ],
+  "unparsed": []
+}

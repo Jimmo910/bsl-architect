@@ -1,0 +1,66 @@
+name: Full BSL LS comparison
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  fixtures:
+    name: Fixtures ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ["1/4", "2/4", "3/4", "4/4"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: rustup show active-toolchain || rustup toolchain install
+      - uses: Swatinem/rust-cache@v2
+      - uses: ./.github/actions/bsl-ls
+      - name: Compare fixture expectations
+        env:
+          BSLA_FIXTURE_SHARD: ${{ matrix.shard }}
+        run: cargo test -p bsla-cli --test fixtures --locked --no-fail-fast -- --ignored --exact fixtures_match_contracts
+
+  other:
+    name: Other live tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: rustup show active-toolchain || rustup toolchain install
+      - uses: Swatinem/rust-cache@v2
+      - uses: ./.github/actions/bsl-ls
+      - name: Install the browser model for the HTML map tests
+        working-directory: tests/jsdom
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Point the tests to Node.js, jsdom and marked
+        run: |
+          {
+            echo "BSLA_HTML_NODE=$(command -v node)"
+            echo "BSLA_HTML_JSDOM=$PWD/tests/jsdom/node_modules/jsdom"
+            echo "BSLA_GFM_MARKED=$PWD/tests/jsdom/node_modules/marked/lib/marked.esm.js"
+          } >> "$GITHUB_ENV"
+      - name: Run the remaining live checks
+        run: >-
+          cargo test -p bsla-cli -p bsla-lsp --lib --test components_end_to_end --test fixtures
+          --test history --test history_accuracy --test history_signals --test live_commands
+          --test memory_report --test no_git --test reference_metrics --test subsystem_quality_live
+          --test unified_cli --test live
+          --locked --no-fail-fast -- --ignored --skip fixtures_match_contracts

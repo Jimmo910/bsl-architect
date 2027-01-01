@@ -1,0 +1,66 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "architecture",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Первый",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Первый/Module.bsl",
+          "line": 2
+        }
+      ],
+      "message": "Contract `Раздел` violated: independent groups: `Верх` must not call `Низ` (call from `Первый` to `Второй`)."
+    },
+    {
+      "rule": "architecture",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Второй",
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Второй/Module.bsl",
+          "line": 2
+        }
+      ],
+      "message": "Contract `Раздел` violated: independent groups: `Низ` must not call `Верх` (call from `Второй` to `Первый`)."
+    }
+  ],
+  "mr_comment_contains": [
+    "Contract"
+  ],
+  "components_report": {
+    "contract_violations": [
+      {
+        "contract": "Раздел",
+        "from": "Рабочий:CommonModule.Второй",
+        "to": "Рабочий:CommonModule.Первый",
+        "sites": [
+          {
+            "file": "Рабочий/src/CommonModules/Второй/Module.bsl",
+            "line": 2
+          }
+        ],
+        "from_group": "Низ",
+        "to_group": "Верх",
+        "entry_modules": []
+      },
+      {
+        "contract": "Раздел",
+        "from": "Рабочий:CommonModule.Первый",
+        "to": "Рабочий:CommonModule.Второй",
+        "sites": [
+          {
+            "file": "Рабочий/src/CommonModules/Первый/Module.bsl",
+            "line": 2
+          }
+        ],
+        "from_group": "Верх",
+        "to_group": "Низ",
+        "entry_modules": []
+      }
+    ]
+  }
+}

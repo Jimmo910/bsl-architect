@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c0bf3cd0-e92e-5522-9575-70b94875efe4">
+  <name>ПроверкаLSP</name>
+  <scriptVariant>Russian</scriptVariant>
+  <commonModules>CommonModule.Целевой</commonModules>
+  <commonModules>CommonModule.Вызовы</commonModules>
+</mdclass:Configuration>

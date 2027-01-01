@@ -1,0 +1,64 @@
+{
+  "command": "diff",
+  "run_mode": "warn",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "ce",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.КлиентА",
+      "base_value": 1,
+      "value": 2,
+      "cause": {
+        "kind": "module_split",
+        "donor": "Рабочий:CommonModule.Донор",
+        "parts": 2
+      },
+      "sites": []
+    },
+    {
+      "rule": "ce",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.КлиентБ",
+      "base_value": 1,
+      "value": 2,
+      "cause": {
+        "kind": "module_split",
+        "donor": "Рабочий:CommonModule.Донор",
+        "parts": 2
+      },
+      "sites": []
+    },
+    {
+      "rule": "ce",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Смешанный",
+      "base_value": 2,
+      "value": 4,
+      "cause": null,
+      "sites": [
+        {
+          "file": "Рабочий/src/CommonModules/Смешанный/Module.bsl",
+          "line": 5
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "Рабочий:CommonModule.КлиентА": {
+      "ce": 2
+    },
+    "Рабочий:CommonModule.КлиентБ": {
+      "ce": 2
+    },
+    "Рабочий:CommonModule.Смешанный": {
+      "ce": 4
+    }
+  },
+  "mr_comment_contains": [
+    "🟡 **Safe to merge. Findings to check: 2**",
+    "- 🟡 Module `Донор` split into 2 parts. As a result, 2 modules now call several parts instead of one module and their Outgoing coupling increased: `КлиентА` 1 → 2, `КлиентБ` 1 → 2.",
+    "- 🟡 `Смешанный` now depends on 2 more modules (`Другой`, line 5, 1 more without new call sites). Outgoing coupling 2 → 4. Reason for the increase: +1 from splitting `Донор`, +1 new dependency (`Другой`)."
+  ]
+}

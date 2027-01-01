@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e9c773d3-e224-469b-83d6-431f3b35a265">
+<name>ФактыМетодов</name><objectBelonging>Adopted</objectBelonging><extension xsi:type="mdclassExtension:ConfigurationExtension"/><namePrefix>Ф_</namePrefix><configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode><configurationExtensionPurpose>AddOn</configurationExtensionPurpose><scriptVariant>Russian</scriptVariant><compatibilityMode>8.3.27</compatibilityMode>
+<commonModules>CommonModule.Факты</commonModules><commonModules>CommonModule.English</commonModules>
+</mdclass:Configuration>

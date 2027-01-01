@@ -1,0 +1,25 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "no-subsystem",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Новый"
+    }
+  ],
+  "mr_comment_contains": [
+    "is outside all subsystems",
+    "No clear candidate. Choose a subsystem based on the purpose of the object."
+  ],
+  "components_report": {
+    "unplaced": [
+      {
+        "object": "Рабочий:CommonModule.Новый",
+        "placement": "none",
+        "hint": null
+      }
+    ]
+  }
+}

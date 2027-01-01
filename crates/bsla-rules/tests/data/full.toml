@@ -1,0 +1,41 @@
+[projects]
+test_masks = ["проверки"]
+exclude = ["**/Сторонние/**"]
+[thresholds]
+ce = 8
+module_lines = 900
+topics = 2
+[thresholds.test]
+ce = 30
+module_lines = 2000
+topics = 4
+[rules]
+removed-call = "warn"
+new-cycle = "block"
+ce = "off"
+module-size = "info"
+unused-export = "off"
+topics = "block"
+export-changed = "warn"
+dynamic-call = "off"
+unparsed-file = "info"
+source-discrepancy = "block"
+[public_api]
+methods = ["ПадьЛуг_ПубличныйИнтерфейс.*", "ПадьЛуг_Обмен.Получить*"]
+[[topics]]
+name = "Соединения"
+modules = ["ПадьЛуг_Заплаты"]
+methods = ["*Соединени*"]
+[dynamic]
+module_accessors = ["ОбщегоНазначения.ОбщийМодуль"]
+[by_name]
+functions = [{ function = "ДлительныеОперации.ВыполнитьВФоне", argument = 0 }]
+properties = ["Процедура"]
+any_literal = true
+[external]
+modules = ["ОбщегоНазначения*"]
+[lsp]
+jvm_args = ["-Xmx4g"]
+startup_timeout_s = 700
+request_timeout_s = 90
+max_passes = 8

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="61b211d3-d892-439f-88dd-4d1aa9996c01">
+  <name>ПередачаВызовСервера</name>
+  <server>true</server>
+  <serverCall>true</serverCall>
+  <clientManagedApplication>false</clientManagedApplication>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

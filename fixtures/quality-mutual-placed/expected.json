@@ -1,0 +1,9 @@
+{
+  "command": "analyze",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "components_report": {
+    "suggestions": []
+  }
+}

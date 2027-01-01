@@ -1,0 +1,63 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "no-subsystem",
+      "level": "warn"
+    },
+    {
+      "rule": "no-subsystem",
+      "level": "warn"
+    },
+    {
+      "rule": "no-subsystem",
+      "level": "warn"
+    }
+  ],
+  "components_report": {
+    "suggestions": [],
+    "unplaced": [
+      {
+        "object": "Рабочий:CommonModule.П_ЗаплатыА",
+        "placement": "none",
+        "hint": {
+          "target": "Рабочий:П_Заплаты",
+          "kind": "existing",
+          "sites": 0,
+          "basis": "name"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаплатыБ",
+        "placement": "none",
+        "hint": {
+          "target": "Рабочий:П_Заплаты",
+          "kind": "existing",
+          "sites": 0,
+          "basis": "name"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ЗаплатыВ",
+        "placement": "none",
+        "hint": {
+          "target": "Рабочий:П_Заплаты",
+          "kind": "existing",
+          "sites": 0,
+          "basis": "name"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.Фон",
+        "placement": "none",
+        "hint": null
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "add to existing subsystem `П_Заплаты` (by name)",
+    "Findings to check: 1"
+  ]
+}

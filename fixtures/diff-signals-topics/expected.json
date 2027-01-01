@@ -1,0 +1,29 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "topics",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Темы"
+    }
+  ],
+  "base_metrics": {
+    "Рабочий:CommonModule.Темы": {
+      "topic_source": "regions",
+      "topic_count": 1,
+      "region_topics": 1
+    }
+  },
+  "metrics": {
+    "Рабочий:CommonModule.Темы": {
+      "topic_source": "regions",
+      "topic_count": 2,
+      "region_topics": 2
+    }
+  },
+  "mr_comment_contains": [
+    "interface area topic count increased from 1 to 2"
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d20527f0-3cc6-1e7b-a127-4e0d525ef567">
+  <name>Подписка</name>
+<source><types>DocumentObject</types></source>
+<event>BeforeWrite</event>
+<handler>CommonModule.НовыеЭкспорты.Подписка</handler>
+</mdclass:EventSubscription>

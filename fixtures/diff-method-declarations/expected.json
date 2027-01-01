@@ -1,0 +1,37 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "edges": [],
+  "external_edges": [],
+  "unparsed": [],
+  "findings": [],
+  "diff": {
+    "methods_renamed": [],
+    "methods_added": [
+      {
+        "module": "Рабочий:CommonModule.Расчёты",
+        "method": "Дополнительный",
+        "line": 13
+      }
+    ],
+    "methods_changed": [
+      {
+        "module": "Рабочий:CommonModule.Расчёты",
+        "method": "Заголовок",
+        "base_module": "Рабочий:CommonModule.Расчёты",
+        "base_method": "Заголовок",
+        "base_line": 9,
+        "line": 9
+      },
+      {
+        "module": "Рабочий:CommonModule.Расчёты",
+        "method": "Изменённый",
+        "base_module": "Рабочий:CommonModule.Расчёты",
+        "base_method": "Изменённый",
+        "base_line": 1,
+        "line": 1
+      }
+    ],
+    "methods_moved": []
+  }
+}

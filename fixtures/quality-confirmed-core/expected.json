@@ -1,0 +1,89 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [],
+  "findings": [
+    {
+      "rule": "no-subsystem",
+      "level": "warn"
+    },
+    {
+      "rule": "no-subsystem",
+      "level": "warn"
+    },
+    {
+      "rule": "no-subsystem",
+      "level": "warn"
+    },
+    {
+      "rule": "no-subsystem",
+      "level": "warn"
+    },
+    {
+      "rule": "subsystem-suggestion",
+      "level": "info"
+    }
+  ],
+  "components_report": {
+    "suggestions": [
+      {
+        "name": "ОбъединениеПродаж",
+        "objects": [
+          "Рабочий:CommonModule.П_ОбъединениеПродажА",
+          "Рабочий:CommonModule.П_ОбъединениеПродажБ",
+          "Рабочий:CommonModule.П_ОбъединениеПродажВ"
+        ],
+        "basis": "name_stem",
+        "shared_callers": 0,
+        "internal_sites": 2,
+        "current": []
+      }
+    ],
+    "unplaced": [
+      {
+        "object": "Рабочий:CommonModule.П_ОбъединениеПродажА",
+        "placement": "none",
+        "hint": {
+          "target": "ОбъединениеПродаж",
+          "kind": "suggested",
+          "sites": 1,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ОбъединениеПродажБ",
+        "placement": "none",
+        "hint": {
+          "target": "ОбъединениеПродаж",
+          "kind": "suggested",
+          "sites": 2,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ОбъединениеПродажВ",
+        "placement": "none",
+        "hint": {
+          "target": "ОбъединениеПродаж",
+          "kind": "suggested",
+          "sites": 1,
+          "basis": "group"
+        }
+      },
+      {
+        "object": "Рабочий:CommonModule.П_ОбъединениеПрофилей",
+        "placement": "none",
+        "hint": null
+      },
+      {
+        "object": "Рабочий:CommonModule.Фон",
+        "placement": "none",
+        "hint": null
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "New objects (3)",
+    "`П_ОбъединениеПрофилей`"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "internal",
+      "from": "Рабочий:CommonModule.ДвеГруппы",
+      "from_method": "А",
+      "to": "Рабочий:CommonModule.ДвеГруппы",
+      "to_method": "Б",
+      "file": "Рабочий/src/CommonModules/ДвеГруппы/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "internal",
+      "from": "Рабочий:CommonModule.ДвеГруппы",
+      "from_method": "В",
+      "to": "Рабочий:CommonModule.ДвеГруппы",
+      "to_method": "Г",
+      "file": "Рабочий/src/CommonModules/ДвеГруппы/Module.bsl",
+      "line": 10
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.ДвеГруппы": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 2,
+      "lcom4_groups": [
+        [
+          "А",
+          "Б"
+        ],
+        [
+          "В",
+          "Г"
+        ]
+      ]
+    },
+    "Рабочий:CommonModule.ТриГруппы": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 3,
+      "lcom4_groups": [
+        [
+          "А"
+        ],
+        [
+          "Б"
+        ],
+        [
+          "В"
+        ]
+      ]
+    },
+    "Рабочий:CommonModule.ОбщееСостояние": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "lcom4_groups": [
+        [
+          "Записать",
+          "Прочитать"
+        ]
+      ]
+    },
+    "Рабочий:CommonModule.БезМетодов": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 0,
+      "lcom4_groups": []
+    }
+  },
+  "cycles": [],
+  "unused_exports": [],
+  "findings": [],
+  "unparsed": []
+}

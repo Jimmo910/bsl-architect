@@ -1,0 +1,27 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "mr_comment_contains": [
+    "No new architecture contract violations."
+  ],
+  "components_report": {
+    "contract_violations": [
+      {
+        "contract": "Запрет",
+        "from": "Рабочий:CommonModule.Второй",
+        "to": "Рабочий:CommonModule.Первый",
+        "sites": [
+          {
+            "file": "Рабочий/src/CommonModules/Второй/Module.bsl",
+            "line": 2
+          }
+        ],
+        "from_group": "Низ",
+        "to_group": "Верх",
+        "entry_modules": []
+      }
+    ]
+  }
+}

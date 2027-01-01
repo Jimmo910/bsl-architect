@@ -1,0 +1,49 @@
+{
+  "command": "analyze",
+  "run_mode": "warn",
+  "exit_code": 0,
+  "edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Перехваты",
+      "from_method": "Переопределить",
+      "to": "Рабочий:CommonModule.Сервис",
+      "to_method": "Обработать",
+      "file": "Рабочий/src/CommonModules/Перехваты/Module.bsl",
+      "line": 8
+    }
+  ],
+  "external_edges": [],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Перехваты": {
+      "ce": 1,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 3
+    },
+    "Рабочий:CommonModule.Сервис": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    }
+  },
+  "cycles": [],
+  "unused_exports": [
+    {
+      "module": "Рабочий:CommonModule.Перехваты",
+      "method": "НовыйЭкспорт",
+      "state": "no_calls"
+    }
+  ],
+  "findings": [
+    {
+      "rule": "unused-export",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Перехваты"
+    }
+  ],
+  "unparsed": []
+}

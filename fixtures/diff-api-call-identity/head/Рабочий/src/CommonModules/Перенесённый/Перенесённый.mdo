@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="64cc53ea-f3ef-7f46-d2e3-9a5041f1bda1">
+  <name>Перенесённый</name>
+<server>true</server>
+<clientManagedApplication>true</clientManagedApplication>
+<externalConnection>true</externalConnection>
+</mdclass:CommonModule>

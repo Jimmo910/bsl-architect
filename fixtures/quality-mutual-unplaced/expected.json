@@ -1,0 +1,22 @@
+{
+  "command": "analyze",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "components_report": {
+    "suggestions": [
+      {
+        "name": "Заплаты",
+        "objects": [
+          "Рабочий:CommonModule.П_ЗаплатыОтбор",
+          "Рабочий:CommonModule.П_ЗаплатыПакеты",
+          "Рабочий:CommonModule.П_ЗаплатыТекст"
+        ],
+        "basis": "name_stem",
+        "shared_callers": 0,
+        "internal_sites": 3,
+        "current": []
+      }
+    ]
+  }
+}

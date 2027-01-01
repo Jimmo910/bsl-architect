@@ -1,0 +1,4 @@
+[rules]
+unused-export = "off"
+[public_api]
+methods = ["Интерфейс.ПоМаске", "Интерфейс.ПолучилЭкспорт"]

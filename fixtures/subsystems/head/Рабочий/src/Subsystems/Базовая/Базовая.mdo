@@ -1,0 +1,1 @@
+<Subsystem uuid="Subsystem-Базовая" objectBelonging="Adopted"><name>Базовая</name><content>CommonModule.Заимствованный</content><content>CommonModule.Смешанный</content><includeInCommandInterface>true</includeInCommandInterface></Subsystem>

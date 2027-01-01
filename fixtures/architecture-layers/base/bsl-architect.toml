@@ -1,0 +1,22 @@
+[rules]
+subsystem-cycle="off"
+removed-call = "off"
+new-cycle = "off"
+ce = "off"
+module-size = "off"
+unused-export = "off"
+topics = "off"
+export-changed = "off"
+dynamic-call = "off"
+unparsed-file = "off"
+source-discrepancy = "off"
+
+[[architecture.groups]]
+name="Верх"
+modules=["Первый"]
+[[architecture.groups]]
+name="Низ"
+subsystems=["Б"]
+[[architecture.layers]]
+name="Слои"
+order=["Верх","Низ"]

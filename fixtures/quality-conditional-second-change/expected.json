@@ -1,0 +1,20 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [],
+  "findings": [],
+  "diff": {
+    "methods_added": [],
+    "methods_moved": [],
+    "methods_changed": [
+      {
+        "module": "Рабочий:CommonModule.ЗаплатыПакеты",
+        "method": "Обработать",
+        "base_module": "Рабочий:CommonModule.ЗаплатыПакеты",
+        "base_method": "Обработать",
+        "line": 6,
+        "base_line": 6
+      }
+    ]
+  }
+}

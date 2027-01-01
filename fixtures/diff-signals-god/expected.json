@@ -1,0 +1,36 @@
+{
+  "command": "diff",
+  "exit_code": 74,
+  "unparsed": [
+
+  ],
+  "findings": [
+    {
+      "rule": "god-module",
+      "level": "warn",
+      "module": "Рабочий:CommonModule.Большой"
+    }
+  ],
+  "base_metrics": {
+    "Рабочий:CommonModule.Большой": {
+      "lines": 1200,
+      "exports": 20,
+      "lcom4": 4,
+      "ce": 4,
+      "god": false
+    }
+  },
+  "metrics": {
+    "Рабочий:CommonModule.Большой": {
+      "lines": 1200,
+      "exports": 20,
+      "lcom4": 5,
+      "ce": 4,
+      "god": true
+    }
+  },
+  "mr_comment_contains": [
+    "Cohesion 4 → 5",
+    "| 5 ↑ worse (was 4) |"
+  ]
+}

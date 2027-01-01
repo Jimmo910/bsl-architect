@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0e5e7527-9cb0-ba00-615b-931e6b28ed25">
+  <name>Обмен</name>
+<server>true</server>
+<clientManagedApplication>true</clientManagedApplication>
+<externalConnection>true</externalConnection>
+</mdclass:CommonModule>

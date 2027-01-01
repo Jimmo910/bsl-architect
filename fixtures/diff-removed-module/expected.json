@@ -1,0 +1,138 @@
+{
+  "command": "diff",
+  "run_mode": "warn",
+  "exit_code": 74,
+  "edges": [],
+  "external_edges": [
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:CommonModule.Вызовы",
+      "from_method": "Запуск",
+      "module": "Старый",
+      "method": "Метод",
+      "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:DataProcessor.Экран/Form.Форма",
+      "from_method": "Запуск",
+      "module": "Старый",
+      "method": "Метод",
+      "file": "Рабочий/src/DataProcessors/Экран/Forms/Форма/Module.bsl",
+      "line": 2
+    },
+    {
+      "kind": "call",
+      "form": "common_module",
+      "from": "Рабочий:DataProcessor.Экран/Form.Форма",
+      "from_method": "Запуск",
+      "module": "ТолькоФорма",
+      "method": "МетодФормы",
+      "file": "Рабочий/src/DataProcessors/Экран/Forms/Форма/Module.bsl",
+      "line": 5
+    }
+  ],
+  "unresolved": [],
+  "metrics": {
+    "Рабочий:CommonModule.Вызовы": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_external": 1
+    },
+    "Рабочий:DataProcessor.Экран/Form.Форма": {
+      "ce": 0,
+      "ca_files": 0,
+      "ca_sites": 0,
+      "lcom4": 1,
+      "ce_external": 2
+    }
+  },
+  "cycles": [],
+  "unused_exports": [],
+  "findings": [
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Старый"
+    },
+    {
+      "rule": "export-changed",
+      "level": "info",
+      "module": "Рабочий:CommonModule.ТолькоФорма"
+    },
+    {
+      "rule": "removed-call",
+      "level": "block",
+      "module": "Рабочий:CommonModule.Старый"
+    },
+    {
+      "rule": "removed-call",
+      "level": "block",
+      "module": "Рабочий:CommonModule.ТолькоФорма"
+    }
+  ],
+  "unparsed": [],
+  "base_metrics": {
+    "Рабочий:CommonModule.Старый": {
+      "ce": 0,
+      "ca_files": 2,
+      "ca_sites": 2,
+      "lcom4": 1
+    },
+    "Рабочий:CommonModule.ТолькоФорма": {
+      "ce": 0,
+      "ca_files": 1,
+      "ca_sites": 1,
+      "lcom4": 1
+    }
+  },
+  "diff": {
+    "methods_renamed": [],
+    "modules_added": [],
+    "modules_removed": [
+      "Рабочий:CommonModule.Старый",
+      "Рабочий:CommonModule.ТолькоФорма"
+    ],
+    "modules_renamed": [],
+    "modules_split": [],
+    "methods_moved": [],
+    "removed_calls": [
+      {
+        "kind": "module",
+        "module": "Старый",
+        "method": "Метод",
+        "file": "Рабочий/src/CommonModules/Вызовы/Module.bsl",
+        "line": 2,
+        "from_module": "Рабочий:CommonModule.Вызовы",
+        "from_method": "Запуск",
+        "target": "Рабочий:CommonModule.Старый"
+      },
+      {
+        "kind": "module",
+        "module": "Старый",
+        "method": "Метод",
+        "file": "Рабочий/src/DataProcessors/Экран/Forms/Форма/Module.bsl",
+        "line": 2,
+        "from_module": "Рабочий:DataProcessor.Экран/Form.Форма",
+        "from_method": "Запуск",
+        "target": "Рабочий:CommonModule.Старый"
+      },
+      {
+        "kind": "module",
+        "module": "ТолькоФорма",
+        "method": "МетодФормы",
+        "file": "Рабочий/src/DataProcessors/Экран/Forms/Форма/Module.bsl",
+        "line": 5,
+        "from_module": "Рабочий:DataProcessor.Экран/Form.Форма",
+        "from_method": "Запуск",
+        "target": "Рабочий:CommonModule.ТолькоФорма"
+      }
+    ],
+    "unresolved_added": []
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "command": "diff",
+  "exit_code": 0,
+  "unparsed": [
+
+  ],
+  "findings": [
+    {
+      "rule": "export-usage",
+      "level": "info",
+      "module": "Рабочий:CommonModule.Сервис"
+    }
+  ],
+  "base_metrics": {
+    "Рабочий:CommonModule.Сервис": {
+      "caller_groups": [
+        {
+          "methods": [
+            "А",
+            "Б"
+          ],
+          "callers": [
+            "Рабочий:CommonModule.Первый"
+          ]
+        },
+        {
+          "methods": [
+            "В",
+            "Г"
+          ],
+          "callers": [
+            "Рабочий:CommonModule.Второй"
+          ]
+        }
+      ],
+      "topic_source": "split",
+      "topic_count": 2
+    }
+  },
+  "diff": {
+    "methods_renamed": [],
+    "modules_split": [
+      {
+        "from": "Рабочий:CommonModule.Сервис",
+        "into": [
+          "Рабочий:CommonModule.ЧастьА",
+          "Рабочий:CommonModule.ЧастьБ"
+        ],
+        "methods": 4
+      }
+    ]
+  },
+  "mr_comment_contains": [
+    "`Сервис` split into 2 modules. Base groups:",
+    "part 1 → `ЧастьА`; part 2 → `ЧастьБ`"
+  ]
+}

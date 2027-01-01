@@ -1,0 +1,4 @@
+<EventSubscription uuid="subscription">
+  <name>ПриЗаписи</name>
+  <handler>CommonModule.Свой.Выполнить</handler>
+</EventSubscription>
